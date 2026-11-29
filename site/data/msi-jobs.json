@@ -3,14 +3,14 @@
     "title": "Élan MSI · Débouchés et opportunités",
     "edition": "Master MSI, France et international : BPCE et API publiques, enrichis d’une sélection éditoriale",
     "scope_id": "msi-international",
-    "last_success_at": "2026-11-28T12:57:34+00:00",
-    "observed_at": "2026-11-28T12:57:34+00:00",
+    "last_success_at": "2026-11-29T13:21:15+00:00",
+    "observed_at": "2026-11-29T13:21:15+00:00",
     "source_url": "https://www.data.gouv.fr/datasets/groupe-bpce-offres-emploi-publiques",
     "api_url": "https://bpce.opendatasoft.com/api/explore/v2.1/catalog/datasets/groupe-bpce-offres-emploi/exports/json",
     "license": "BPCE : Licence Ouverte 2.0 ; autres plateformes : liens factuels et synthèses originales, pas de licence ouverte présumée",
     "license_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
-    "raw_rows": 1854,
-    "france_rows": 1769,
+    "raw_rows": 1845,
+    "france_rows": 1760,
     "matched_location_rows": 218,
     "unique_offers": 143,
     "bpce_unique_offers": 84,
@@ -20,7 +20,7 @@
         "key": "sr-soprasteria1",
         "name": "Sopra Steria",
         "offers": 40,
-        "observed_at": "2026-11-28T12:57:34+00:00",
+        "observed_at": "2026-11-29T13:21:15+00:00",
         "bounded_selection": true,
         "truncated": true,
         "max_pages_per_query": 12,
@@ -31,7 +31,7 @@
         "key": "sr-boschgroup",
         "name": "Bosch",
         "offers": 11,
-        "observed_at": "2026-11-28T12:57:34+00:00",
+        "observed_at": "2026-11-29T13:21:15+00:00",
         "bounded_selection": true,
         "truncated": true,
         "max_pages_per_query": 12,
@@ -167,10 +167,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-27T15:37:16",
       "salary_min": null,
       "salary_max": null,
@@ -220,10 +220,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-27T15:19:34",
       "salary_min": null,
       "salary_max": null,
@@ -272,10 +272,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-27T13:55:43",
       "salary_min": null,
       "salary_max": null,
@@ -326,10 +326,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-26T16:12:33",
       "salary_min": null,
       "salary_max": null,
@@ -375,10 +375,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-26T14:31:06",
       "salary_min": null,
       "salary_max": null,
@@ -428,10 +428,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-26T12:57:28",
       "salary_min": null,
       "salary_max": null,
@@ -478,10 +478,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-26T08:22:21",
       "salary_min": null,
       "salary_max": null,
@@ -530,10 +530,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-25T14:44:29",
       "salary_min": null,
       "salary_max": null,
@@ -582,10 +582,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-25T14:36:51",
       "salary_min": null,
       "salary_max": null,
@@ -634,10 +634,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-25T13:22:30",
       "salary_min": null,
       "salary_max": null,
@@ -681,10 +681,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-25T11:10:13",
       "salary_min": null,
       "salary_max": null,
@@ -833,10 +833,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-24T17:39:24",
       "salary_min": null,
       "salary_max": null,
@@ -884,10 +884,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-24T16:50:28",
       "salary_min": null,
       "salary_max": null,
@@ -932,10 +932,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-24T11:08:52",
       "salary_min": null,
       "salary_max": null,
@@ -984,10 +984,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-24T09:07:59",
       "salary_min": null,
       "salary_max": null,
@@ -1036,10 +1036,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-23T16:02:23",
       "salary_min": null,
       "salary_max": null,
@@ -1087,10 +1087,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-23T15:29:46",
       "salary_min": null,
       "salary_max": null,
@@ -1136,10 +1136,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-23T09:48:38",
       "salary_min": null,
       "salary_max": null,
@@ -1187,10 +1187,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-23T09:41:04",
       "salary_min": null,
       "salary_max": null,
@@ -1238,10 +1238,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-23T09:41:02",
       "salary_min": null,
       "salary_max": null,
@@ -1290,10 +1290,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-20T17:33:44",
       "salary_min": null,
       "salary_max": null,
@@ -1454,10 +1454,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-20T16:29:36",
       "salary_min": null,
       "salary_max": null,
@@ -1505,10 +1505,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-20T09:01:18",
       "salary_min": null,
       "salary_max": null,
@@ -1556,10 +1556,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-19T15:10:06",
       "salary_min": null,
       "salary_max": null,
@@ -1700,10 +1700,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-19T14:08:07",
       "salary_min": null,
       "salary_max": null,
@@ -1851,10 +1851,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-19T13:44:47",
       "salary_min": null,
       "salary_max": null,
@@ -1992,10 +1992,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-18T13:12:40",
       "salary_min": null,
       "salary_max": null,
@@ -2124,10 +2124,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-18T13:12:01",
       "salary_min": null,
       "salary_max": null,
@@ -2174,10 +2174,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-18T12:38:49",
       "salary_min": null,
       "salary_max": null,
@@ -2223,10 +2223,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-18T10:10:09",
       "salary_min": null,
       "salary_max": null,
@@ -2276,10 +2276,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-17T12:54:46",
       "salary_min": null,
       "salary_max": null,
@@ -2326,10 +2326,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-16T22:05:00",
       "salary_min": null,
       "salary_max": null,
@@ -2374,10 +2374,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-13T15:25:01",
       "salary_min": null,
       "salary_max": null,
@@ -2427,10 +2427,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-13T13:18:09",
       "salary_min": null,
       "salary_max": null,
@@ -2477,10 +2477,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-13T12:56:19",
       "salary_min": null,
       "salary_max": null,
@@ -2526,10 +2526,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-12T17:10:07",
       "salary_min": null,
       "salary_max": null,
@@ -2577,10 +2577,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-10T14:10:07",
       "salary_min": null,
       "salary_max": null,
@@ -2630,10 +2630,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-10T11:10:05",
       "salary_min": null,
       "salary_max": null,
@@ -2684,10 +2684,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-09T17:03:38",
       "salary_min": null,
       "salary_max": null,
@@ -2734,10 +2734,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-06T11:10:04",
       "salary_min": null,
       "salary_max": null,
@@ -2785,10 +2785,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-06T08:16:33",
       "salary_min": null,
       "salary_max": null,
@@ -2836,10 +2836,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-06T08:14:59",
       "salary_min": null,
       "salary_max": null,
@@ -2888,10 +2888,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-06T08:13:11",
       "salary_min": null,
       "salary_max": null,
@@ -2940,10 +2940,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-06T08:08:43",
       "salary_min": null,
       "salary_max": null,
@@ -2991,10 +2991,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-05T14:33:56",
       "salary_min": null,
       "salary_max": null,
@@ -3043,10 +3043,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-05T14:10:05",
       "salary_min": null,
       "salary_max": null,
@@ -3171,10 +3171,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-05T11:26:49",
       "salary_min": null,
       "salary_max": null,
@@ -3223,10 +3223,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-04T15:42:13",
       "salary_min": null,
       "salary_max": null,
@@ -3273,10 +3273,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-04T12:10:10",
       "salary_min": null,
       "salary_max": null,
@@ -3322,10 +3322,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-03T12:37:57",
       "salary_min": null,
       "salary_max": null,
@@ -3373,10 +3373,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-02T11:10:06",
       "salary_min": null,
       "salary_max": null,
@@ -3424,10 +3424,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-02T09:10:10",
       "salary_min": null,
       "salary_max": null,
@@ -3476,10 +3476,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-28T07:10:13",
       "salary_min": null,
       "salary_max": null,
@@ -3523,10 +3523,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-28T07:10:06",
       "salary_min": null,
       "salary_max": null,
@@ -3574,10 +3574,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-27T16:10:09",
       "salary_min": null,
       "salary_max": null,
@@ -3714,10 +3714,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-27T10:01:45",
       "salary_min": null,
       "salary_max": null,
@@ -3864,10 +3864,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-23T14:42:10",
       "salary_min": null,
       "salary_max": null,
@@ -4004,10 +4004,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-23T14:17:37",
       "salary_min": null,
       "salary_max": null,
@@ -4054,10 +4054,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-22T17:04:24",
       "salary_min": null,
       "salary_max": null,
@@ -4101,10 +4101,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-21T14:10:11",
       "salary_min": null,
       "salary_max": null,
@@ -4155,10 +4155,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-21T10:10:07",
       "salary_min": null,
       "salary_max": null,
@@ -4317,10 +4317,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-19T15:04:47",
       "salary_min": null,
       "salary_max": null,
@@ -4366,10 +4366,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-19T07:52:09",
       "salary_min": null,
       "salary_max": null,
@@ -4414,10 +4414,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-16T09:54:33",
       "salary_min": null,
       "salary_max": null,
@@ -4462,10 +4462,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-14T15:33:53",
       "salary_min": null,
       "salary_max": null,
@@ -4515,10 +4515,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-14T10:10:05",
       "salary_min": null,
       "salary_max": null,
@@ -4566,10 +4566,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-13T10:10:11",
       "salary_min": null,
       "salary_max": null,
@@ -4615,10 +4615,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-12T15:47:19",
       "salary_min": null,
       "salary_max": null,
@@ -4666,10 +4666,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-09T15:06:14",
       "salary_min": null,
       "salary_max": null,
@@ -4716,10 +4716,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-09T09:10:12",
       "salary_min": null,
       "salary_max": null,
@@ -4768,10 +4768,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-07T15:11:57",
       "salary_min": null,
       "salary_max": null,
@@ -4818,10 +4818,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-06T11:10:10",
       "salary_min": null,
       "salary_max": null,
@@ -4959,10 +4959,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-18T13:37:40",
       "salary_min": null,
       "salary_max": null,
@@ -5010,10 +5010,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-16T08:29:53",
       "salary_min": null,
       "salary_max": null,
@@ -5057,10 +5057,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-15T13:57:47",
       "salary_min": null,
       "salary_max": null,
@@ -5198,10 +5198,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-14T09:49:10",
       "salary_min": null,
       "salary_max": null,
@@ -5250,10 +5250,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-08T08:01:46",
       "salary_min": null,
       "salary_max": null,
@@ -5299,10 +5299,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-08-14T12:10:05",
       "salary_min": null,
       "salary_max": null,
@@ -5351,10 +5351,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-08-04T07:37:12",
       "salary_min": null,
       "salary_max": null,
@@ -5404,10 +5404,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-07-20T13:22:45",
       "salary_min": null,
       "salary_max": null,
@@ -5457,10 +5457,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-07-20T08:34:35",
       "salary_min": null,
       "salary_max": null,
@@ -5627,10 +5627,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-07-16T12:29:46",
       "salary_min": null,
       "salary_max": null,
@@ -5682,10 +5682,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-07-07T13:17:29",
       "salary_min": null,
       "salary_max": null,
@@ -5732,10 +5732,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-07-07T13:17:21",
       "salary_min": null,
       "salary_max": null,
@@ -6216,10 +6216,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-26T10:59:05.440Z",
       "published_at": "2026-11-26T10:59:05.440Z",
       "salary_min": null,
@@ -6267,10 +6267,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-26T10:25:33.094Z",
       "published_at": "2026-11-26T10:25:33.094Z",
       "salary_min": null,
@@ -6319,10 +6319,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-26T10:07:30.709Z",
       "published_at": "2026-11-26T10:07:30.709Z",
       "salary_min": null,
@@ -6369,10 +6369,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-24T21:27:49.890Z",
       "published_at": "2026-11-24T21:27:49.890Z",
       "salary_min": null,
@@ -6420,10 +6420,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-24T08:20:09.939Z",
       "published_at": "2026-11-24T08:20:09.939Z",
       "salary_min": null,
@@ -6472,10 +6472,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-24T07:19:31.502Z",
       "published_at": "2026-11-24T07:19:31.502Z",
       "salary_min": null,
@@ -6524,10 +6524,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-23T08:41:13.272Z",
       "published_at": "2026-11-23T08:41:13.272Z",
       "salary_min": null,
@@ -6577,10 +6577,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-19T15:13:14.659Z",
       "published_at": "2026-11-19T15:13:14.659Z",
       "salary_min": null,
@@ -6628,10 +6628,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-19T13:46:32.185Z",
       "published_at": "2026-11-19T13:46:32.185Z",
       "salary_min": null,
@@ -6679,10 +6679,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-19T10:55:35.671Z",
       "published_at": "2026-11-19T10:55:35.671Z",
       "salary_min": null,
@@ -6730,10 +6730,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-19T10:33:01.707Z",
       "published_at": "2026-11-19T10:33:01.707Z",
       "salary_min": null,
@@ -6783,10 +6783,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-12T14:39:33.840Z",
       "published_at": "2026-11-12T14:39:33.840Z",
       "salary_min": null,
@@ -6839,10 +6839,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-10T12:45:57.918Z",
       "published_at": "2026-11-10T12:45:57.918Z",
       "salary_min": null,
@@ -6888,10 +6888,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-09T11:15:03.358Z",
       "published_at": "2026-11-09T11:15:03.358Z",
       "salary_min": null,
@@ -6943,10 +6943,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-06T15:10:27.669Z",
       "published_at": "2026-11-06T15:10:27.669Z",
       "salary_min": null,
@@ -6994,10 +6994,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-05T15:19:11.655Z",
       "published_at": "2026-11-05T15:19:11.655Z",
       "salary_min": null,
@@ -7047,10 +7047,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-05T14:25:41.695Z",
       "published_at": "2026-11-05T14:25:41.695Z",
       "salary_min": null,
@@ -7099,10 +7099,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-04T14:03:51.878Z",
       "published_at": "2026-11-04T14:03:51.878Z",
       "salary_min": null,
@@ -7152,10 +7152,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-04T09:04:41.953Z",
       "published_at": "2026-11-04T09:04:41.953Z",
       "salary_min": null,
@@ -7202,10 +7202,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-03T10:41:43.047Z",
       "published_at": "2026-11-03T10:41:43.047Z",
       "salary_min": null,
@@ -7253,10 +7253,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-29T13:48:28.794Z",
       "published_at": "2026-10-29T13:48:28.794Z",
       "salary_min": null,
@@ -7305,10 +7305,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-29T13:45:14.293Z",
       "published_at": "2026-10-29T13:45:14.293Z",
       "salary_min": null,
@@ -7358,10 +7358,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-29T13:44:43.338Z",
       "published_at": "2026-10-29T13:44:43.338Z",
       "salary_min": null,
@@ -7410,10 +7410,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-29T09:21:01.281Z",
       "published_at": "2026-10-29T09:21:01.281Z",
       "salary_min": null,
@@ -7462,10 +7462,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-28T12:11:35.245Z",
       "published_at": "2026-10-28T12:11:35.245Z",
       "salary_min": null,
@@ -7513,10 +7513,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-27T14:18:48.740Z",
       "published_at": "2026-10-27T14:18:48.740Z",
       "salary_min": null,
@@ -7566,10 +7566,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-26T10:17:15.249Z",
       "published_at": "2026-10-26T10:17:15.249Z",
       "salary_min": null,
@@ -7615,10 +7615,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-21T09:09:25.498Z",
       "published_at": "2026-10-21T09:09:25.498Z",
       "salary_min": null,
@@ -7664,10 +7664,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-20T12:15:41.302Z",
       "published_at": "2026-10-20T12:15:41.302Z",
       "salary_min": null,
@@ -7713,10 +7713,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-28T16:55:53.183Z",
       "published_at": "2026-09-28T16:55:53.183Z",
       "salary_min": null,
@@ -7767,10 +7767,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-28T08:33:10.165Z",
       "published_at": "2026-09-28T08:33:10.165Z",
       "salary_min": null,
@@ -7820,10 +7820,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-25T09:18:01.147Z",
       "published_at": "2026-09-25T09:18:01.147Z",
       "salary_min": null,
@@ -7872,10 +7872,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-16T11:06:37.696Z",
       "published_at": "2026-09-16T11:06:37.696Z",
       "salary_min": null,
@@ -7924,10 +7924,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-16T10:58:26.604Z",
       "published_at": "2026-09-16T10:58:26.604Z",
       "salary_min": null,
@@ -7976,10 +7976,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-16T10:57:41.462Z",
       "published_at": "2026-09-16T10:57:41.462Z",
       "salary_min": null,
@@ -8025,10 +8025,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-16T10:29:41.961Z",
       "published_at": "2026-09-16T10:29:41.961Z",
       "salary_min": null,
@@ -8076,10 +8076,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-16T10:06:14.323Z",
       "published_at": "2026-09-16T10:06:14.323Z",
       "salary_min": null,
@@ -8127,10 +8127,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-16T09:45:25.709Z",
       "published_at": "2026-09-16T09:45:25.709Z",
       "salary_min": null,
@@ -8178,10 +8178,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-16T09:36:46.152Z",
       "published_at": "2026-09-16T09:36:46.152Z",
       "salary_min": null,
@@ -8230,10 +8230,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-09-15T14:14:31.972Z",
       "published_at": "2026-09-15T14:14:31.972Z",
       "salary_min": null,
@@ -8281,10 +8281,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-26T09:24:47.088Z",
       "published_at": "2026-11-26T09:24:47.088Z",
       "salary_min": null,
@@ -8334,10 +8334,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-26T03:03:19.830Z",
       "published_at": "2026-11-26T03:03:19.830Z",
       "salary_min": null,
@@ -8384,10 +8384,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-17T10:03:33.636Z",
       "published_at": "2026-11-17T10:03:33.636Z",
       "salary_min": null,
@@ -8438,10 +8438,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-09T12:13:30.818Z",
       "published_at": "2026-11-09T12:13:30.818Z",
       "salary_min": null,
@@ -8489,10 +8489,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-11-06T13:56:59.298Z",
       "published_at": "2026-11-06T13:56:59.298Z",
       "salary_min": null,
@@ -8540,10 +8540,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-09T18:27:01.312Z",
       "published_at": "2026-10-09T18:27:01.312Z",
       "salary_min": null,
@@ -8590,10 +8590,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-10-08T12:56:26.600Z",
       "published_at": "2026-10-08T12:56:26.600Z",
       "salary_min": null,
@@ -8644,10 +8644,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-08-06T12:57:19.253Z",
       "published_at": "2026-08-06T12:57:19.253Z",
       "salary_min": null,
@@ -8695,10 +8695,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-07-03T08:44:57.141Z",
       "published_at": "2026-07-03T08:44:57.141Z",
       "salary_min": null,
@@ -8748,10 +8748,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2026-04-09T07:33:15.772Z",
       "published_at": "2026-04-09T07:33:15.772Z",
       "salary_min": null,
@@ -8801,10 +8801,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-11-28T12:57:34+00:00",
+      "observed_at": "2026-11-29T13:21:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-11-28T12:57:34+00:00",
+      "status_checked_at": "2026-11-29T13:21:15+00:00",
       "modified_at": "2022-11-07T03:46:49.030Z",
       "published_at": "2022-11-07T03:46:49.030Z",
       "salary_min": null,
