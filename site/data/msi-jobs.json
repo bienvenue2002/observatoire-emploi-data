@@ -3,24 +3,24 @@
     "title": "Élan MSI · Débouchés et opportunités",
     "edition": "Master MSI, France et international : BPCE et API publiques, enrichis d’une sélection éditoriale",
     "scope_id": "msi-international",
-    "last_success_at": "2026-12-07T15:15:37+00:00",
-    "observed_at": "2026-12-07T15:15:37+00:00",
+    "last_success_at": "2026-12-08T15:28:28+00:00",
+    "observed_at": "2026-12-08T15:28:28+00:00",
     "source_url": "https://www.data.gouv.fr/datasets/groupe-bpce-offres-emploi-publiques",
     "api_url": "https://bpce.opendatasoft.com/api/explore/v2.1/catalog/datasets/groupe-bpce-offres-emploi/exports/json",
     "license": "BPCE : Licence Ouverte 2.0 ; autres plateformes : liens factuels et synthèses originales, pas de licence ouverte présumée",
     "license_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
-    "raw_rows": 1837,
-    "france_rows": 1743,
-    "matched_location_rows": 222,
-    "unique_offers": 145,
-    "bpce_unique_offers": 81,
+    "raw_rows": 1838,
+    "france_rows": 1745,
+    "matched_location_rows": 219,
+    "unique_offers": 142,
+    "bpce_unique_offers": 78,
     "editorial_offers": 8,
     "additional_sources": [
       {
         "key": "sr-soprasteria1",
         "name": "Sopra Steria",
-        "offers": 40,
-        "observed_at": "2026-12-07T15:15:37+00:00",
+        "offers": 39,
+        "observed_at": "2026-12-08T15:28:28+00:00",
         "bounded_selection": true,
         "truncated": false,
         "max_pages_per_query": 12,
@@ -30,8 +30,8 @@
       {
         "key": "sr-boschgroup",
         "name": "Bosch",
-        "offers": 16,
-        "observed_at": "2026-12-07T15:15:37+00:00",
+        "offers": 17,
+        "observed_at": "2026-12-08T15:28:28+00:00",
         "bounded_selection": true,
         "truncated": true,
         "max_pages_per_query": 12,
@@ -41,28 +41,28 @@
     ],
     "public_api_offers": 56,
     "sources": {
-      "Groupe BPCE · Open Data": 81,
+      "Groupe BPCE · Open Data": 78,
       "Deloitte · via Welcome to the Jungle": 2,
       "Capgemini · site carrières": 2,
       "Welcome to the Jungle": 2,
       "JobTeaser · annonces publiques": 2,
-      "Sopra Steria · SmartRecruiters": 40,
-      "Bosch · SmartRecruiters": 16
+      "Sopra Steria · SmartRecruiters": 39,
+      "Bosch · SmartRecruiters": 17
     },
     "competency_statistics": "Descriptions intégrales BPCE uniquement ; les fiches éditoriales sont exclues du dénominateur.",
     "salary_available": 0,
     "scope": "Offres liées aux métiers du Master MSI, France et international. Export BPCE, sélections bornées d’API publiques et fiches éditoriales. Corpus partiel, non représentatif. Rattachement pédagogique indicatif, sans garantie d’éligibilité ni d’ouverture actuelle.",
     "deduplication": "Une annonce par référence source ; les villes multiples sont regroupées.",
     "families": {
-      "Chef de projet SI": 20,
-      "Data Analyst": 11,
-      "Data Engineer / Architecture": 16,
       "Product Owner": 5,
+      "Consultant cybersécurité": 8,
+      "Chef de projet SI": 19,
+      "Data Analyst": 10,
+      "Data Engineer / Architecture": 17,
       "Data Scientist": 9,
-      "Autres métiers data": 14,
-      "Business Analyst": 31,
+      "Autres métiers data": 15,
+      "Business Analyst": 30,
       "Conseil & transformation SI": 19,
-      "Consultant cybersécurité": 10,
       "Scrum Master": 1,
       "Gouvernance et qualité des données": 1,
       "Responsable Analytics": 1,
@@ -71,15 +71,15 @@
     },
     "pipeline_version": "4.0.0",
     "domains": {
-      "Chef de projet SI": 20,
-      "Data Analyst": 11,
-      "Data Engineer / Architecture": 16,
       "Product Owner": 5,
+      "Consultant cybersécurité": 8,
+      "Chef de projet SI": 19,
+      "Data Analyst": 10,
+      "Data Engineer / Architecture": 17,
       "Data Scientist": 9,
-      "Autres métiers data": 14,
-      "Business Analyst": 31,
+      "Autres métiers data": 15,
+      "Business Analyst": 30,
       "Conseil & transformation SI": 19,
-      "Consultant cybersécurité": 10,
       "Scrum Master": 1,
       "Gouvernance et qualité des données": 1,
       "Responsable Analytics": 1,
@@ -118,13 +118,166 @@
       "US",
       "VN"
     ],
-    "international_offers": 19,
+    "international_offers": 20,
     "student_offers": 87,
     "archived_offers": 2,
-    "non_archived_offers": 143,
-    "bpce_share_percent": 55.9
+    "non_archived_offers": 140,
+    "bpce_share_percent": 54.9
   },
   "jobs": [
+    {
+      "id": "CASDEN01447",
+      "title": "PRODUCT OWNER - DM PRODUCTION BANCAIRE F/H",
+      "company": "Casden - Banque Populaire",
+      "family": "Product Owner",
+      "contract": "CDI",
+      "source_contract": "CDI",
+      "domain": "Product Owner",
+      "duration": null,
+      "duration_evidence": null,
+      "duration_note": null,
+      "education_level": "Bac+5",
+      "education_evidence": "Bac +5",
+      "education_note": "Champ degree de l’export BPCE.",
+      "study_stage": null,
+      "study_stage_evidence": null,
+      "requirements_method": "bpce_structured_and_text",
+      "locations": [
+        {
+          "city": "Champs sur Marne",
+          "region": "Île-de-France",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Ile de France"
+          }
+        }
+      ],
+      "skills": [
+        "Agile",
+        "Excel",
+        "Jira",
+        "Recette / tests",
+        "SQL"
+      ],
+      "description": "Envie d'une aventure à taille humaine au sein d'un collectif animé par la satisfaction de nos sociétaires ? Rejoignez la CASDEN Banque Populaire, Banque coopérative de la Fonction Publique. Outre nos activités bancaires - épargne, crédit et caution - nous menons une politique d'engagement sociétal forte, notamment dans l'éducation, la recherche, la culture, la santé, et l'économie sociale et solidaire. L'appartenance au Groupe BPCE - 2ème Groupe bancaire français vous permettra de construire votre carrière dans un univers varié aux multiples métiers et de relever de nombreux défis. Au quotidien, nous encourageons l'autonomie, la co-construction, la culture de l'innovation et donnons du sens à la mission de nos collaborateurs. Poste et missions Rattaché(e) à la Direction des Services Informatiques, dans le domaine métier Risques Clients & Finance, vous aurez la responsabilité de servir les besoins SI de l’entreprise sur les 2 périmètres suivants : Les Risques dont les projets réglementaires se réalisent souvent avec BPCE-SA, la gestion des défauts et la notation des clients La Finance avec la gestion des moyens de paiements et les applications nécessaires à la comptabilité, le contrôle de gestion et la gestion financière. A ce titre, vos principales missions : Assurer la responsabilité d'un portefeuille d'applications du domaine Risques Clients et Finance. Garantir l'adéquation permanente des applications aux besoins métiers et aux orientations de la DSI Identifier les opportunités d'amélioration, les risques fonctionnels et les enjeux d'obsolescence Contribuer à la définition et à l'exécution de la feuille de route des applications Gérer et prioriser le backlog Piloter le backlog des demandes d'évolutions et de corrections Prioriser les sujets en concertation avec les métiers et le responsable de domaine Aider à l'arbitrage entre les besoins correctifs, réglementaires, techniques et fonctionnels Préparer les comités de priorisation et assurer le suivi des décisions Veiller à la bonne prise en charge des demandes jusqu'à leur mise en production Prendre en charge les projets de taille limitée Assurer le pilotage de projets applicatifs de taille limitée sur votre périmètre Coordonner les différents intervenants (métiers, Business Analysts, développeurs, architectes, production, éditeurs et intégrateurs) Suivre les plannings, les risques, les dépendances et les plans d'actions Garantir le respect des engagements en matière de coûts, délais et qualité Organiser avec la squad et les autres domaines / centre de services les phases de recette de déploiement et d'accompagnement au changement Contribuer au pilotage des réalisations Participer aux cérémonies Agile et aux instances de suivi Suivre l'avancement des travaux et faciliter la résolution des points de blocage Veiller à la qualité des livrables et à leur conformité avec les attentes exprimées Assurer la relation avec les métiers et les partenaires Être l'interlocuteur privilégié des métiers sur votre périmètre applicatif Assurer le suivi des engagements pris vis-à-vis des utilisateurs Participer aux échanges avec les éditeurs et partenaires externes Contribuer à l'amélioration continue des processus du domaine Production bancaire Profil et compétences requises De formation supérieure Bac+5 en Informatique ou Ingénieur, nous recherchons un profil disposant d'une expérience significative dans le pilotage applicatif, la gestion de backlog ou la conduite de projets en environnement bancaire. Vous connaissez le domaine bancaire avec au minimum 3 ans d’expérience dans les risques et la finance bancaire. Vous avez déjà travaillé sur des projets informatiques concernant la notation Bâloise et les moyens de paiement SEPA. Vous avez de bonnes qualités de rédaction et de bonnes qualités de communication. Orienté clients, vous avez une bonne capacité d’organisation et vous êtes méthodique. Vous savez respecter vos engagements, les délais et les objectifs fixés. Vous avez une expérience significative de 5 à 7 ans dans le rôle de Product Owner et vous maîtrisez les méthodes agiles Vous avez de l’appétence pour l’acquisition de nouvelles connaissances sur un SI bancaire. Compétences techniques & fonctionnelles sur le domaine de la finance et des risques financiers sont un atout pour échanger avec le business analyst, les développeurs et les métiers Une connaissance de l'un ou plusieurs des domaines suivants serait particulièrement appréciée : Processus comptable, des moyens de paiement SEPA et de la notation Bâloise ; Outils JIRA, REDMINE et CONFLUENCE ; Progiciel EPE de Sopra Banking Software (SBS) ; Progiciel AFAH de AXWAY ; Requêtage SQL dans des bases de données ; Les outils bureautiques de Microsoft Office (Excel, PowerPoint, etc) et VISIO ; Environnement bancaire BPCE. Qualités attendues : Sens des priorités et capacité d'arbitrage ; Vision produit et orientation valeur métier ; Leadership et capacité à coordonner des acteurs multiples ; Forte culture du résultat ; Excellentes capacités de communication et de négociation ; Esprit d'analyse et de synthèse ; Autonomie et sens des responsabilités. On ne fait pas de « différences », on recrute selon les compétences. La CASDEN Banque Populaire s’engage en faveur de la diversité et de la mixité. Informations complémentaires sur le poste Poste basé à Champs-sur-Marne à 5 min à pied du RER A - sortie Noisy-Champs Forfait jours : 200,5 jours travaillés (26 CP + 22.5 RTT) Rémunération brute annuelle fixe sur 12 mois selon profil + intéressement + participation Télétravail possible (8 jours par mois) Remboursement transports en commun à 75% Soucieuse de la qualité de vie au travail, la CASDEN met à disposition de ses collaborateurs une salle de sport ou encore un restaurant d'entreprise au sein de ses locaux. Pour renforcer l'esprit l'équipe, nous vous proposons régulièrement de participer à des challenges sportifs CASDEN et Groupe BPCE, ou encore des adhésions à des organisations associatives ou sportives.",
+      "source": "Groupe BPCE · Open Data",
+      "source_url": "https://recrutement.bpce.fr/job/product-owner-dm-production-bancaire-f-h",
+      "source_key": "bpce",
+      "collection_method": "open_data",
+      "pathways": [
+        "CMSI"
+      ],
+      "observed_at": "2026-12-08T15:28:28+00:00",
+      "status": "source_present",
+      "status_origin": "bpce_export",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
+      "modified_at": "2026-12-08T08:45:37",
+      "salary_min": null,
+      "salary_max": null,
+      "remote_source": null
+    },
+    {
+      "id": "ESTREEM00048",
+      "title": "Senior Cyber & IT Risk Analyst (H/F)",
+      "company": "ESTREEM",
+      "family": "Consultant cybersécurité",
+      "contract": "CDI",
+      "source_contract": "CDI",
+      "domain": "Consultant cybersécurité",
+      "duration": null,
+      "duration_evidence": null,
+      "duration_note": null,
+      "education_level": "Bac+5",
+      "education_evidence": "Bac +5",
+      "education_note": "Champ degree de l’export BPCE.",
+      "study_stage": null,
+      "study_stage_evidence": null,
+      "requirements_method": "bpce_structured_and_text",
+      "locations": [
+        {
+          "city": "Toulouse",
+          "region": "Occitanie",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Occitanie"
+          }
+        }
+      ],
+      "skills": [
+        "Cybersécurité"
+      ],
+      "description": "Estreem : la nouvelle référence du processing de paiements en Europe Née d’un partenariat stratégique entre deux grands groupes bancaires français, BNP Paribas et BPCE, Estreem est une fintech autonome lancée en février 2025. Son ambition : devenir le premier processeur de paiements souverain en France, capable d’opérer à l’échelle européenne. Dans un secteur des paiements en pleine transformation, Estreem se positionne comme un acteur de rupture, alliant sécurité, agilité technologique et compétitivité économique. L’objectif est clair : intégrer rapidement le TOP 3 des processeurs européens. Dotée d’une plateforme de nouvelle génération, Estreem couvre l’ensemble de la chaîne de valeur du processing carte, de l’édition logicielle à la gestion opérationnelle, en s’appuyant sur une infrastructure de pointe (cloud). Elle prend en charge tous les grands schemes de paiement (CB, Visa, Mastercard) ainsi que les nouveaux schemes européens, comme Wero. Pensée dès sa création pour rayonner au-delà des frontières françaises, Estreem vise à devenir un pilier de l’autonomie stratégique européenne dans le domaine des paiements. Les 3“E” d’Estreem résument son ADN : l’Excellence technologique, l’Expertise métier, une vision Européenne forte. 📍Où nous sommes : Paris, Lyon, Toulouse Plus d’informations sur Estreem et nos projets sont disponibles sur notre site web : Estreem | European Payment Processing for Banks Poste et missions💼 Votre rôle chez Estreem Rattaché directement au Cyber & IT Risks Director, le/la Senior Cyber & IT Risk Analyst aura pour objectifs majeurs l’identification, l’évaluation, le pilotage et le reporting des risques Cyber et IT (y.c. résilience SI) liées aux systèmes d’information en conformité avec les exigences de place (DORA, PCI DSS, NIST, IBM FS Cloud, ISO 27001…) et les standards de l’entreprise. Sa capacité à collaborer efficacement avec l’équipe Security IT du pôle Technology sera également un facteur déterminant pour garantir un haut niveau de sécurité à l’ensemble des systèmes d’information. L’ensemble des activités d’ESTREEM seront couvertes : Edition logiciel Exploitation logiciel Gestion des opérations de paiements Vos responsabilités : Réaliser les analyses concernant notamment les risques liés à la cybersécurité, à l’exploitation, à la résilience IT ainsi qu’au développement : la probabilité d’occurrence, les impacts opérationnels, les dispositifs de maitrise de risque associés. Alimenter et maintenir la cartographie des risques de l’entreprise afin de garantir une vision et une consolidation à jour. Piloter les plans de remédiation et suivre l’avancement des actions d’atténuation des risques. Contribuer à la formalisation et à l’évolution des politiques de cybersécurité, de résilience IT, de développement et d’exploitation des SI en s’appuyant notamment sur les différents référentiels réglementaires ou de place et en tenant compte des objectifs de l’entreprise ainsi que des contraintes technologiques et/ou économiques. Analyser les incidents Cyber et IT, participer aux analyses des causes et suivre la mise en œuvre des actions correctrices. Assurer le reporting réglementaire associé. Apporter son support aux audits de conformité et de certification en collaboration avec l’équipe IT Security. Contribuer activement à la diffusion et au développement de la culture Risques Cyber et IT auprès de l’ensemble des collaborateurs, en menant par exemple des actions de sensibilisation, de communication et de formation adaptées. Assurer une veille active sur les évolutions technologiques, règlementaires et sur l’évolution des menaces afin de maintenir une expertise de haut niveau pour rester à jour sur les évolutions du secteur. Collaborer avec l’équipe IT Security et les Direction métiers pour renforcer la résilience des systèmes d’information, contribuer aux exercices de continuité d’activité, analyser les résultats et recommander des actions d’amélioration. Profil et compétences requises🎯Votre profil Diplôme d’ingénieur - Bac+5 - Master avec une spécialisation dans un secteur technique ou un équivalent avec une école spécialisée. Expérience d’au moins 10 ans dans la Tech et la sécurité avec au minimum 5 ans sur un poste similaire de Senior Cyber & IT Risks. Français courant (C2), Anglais professionnel (B2-C1). 📌 Compétences clés requises Compétences techniques & Réglementaires Certification CISSP (Certified Information Systems Security Professional) recommandée. Compétences en sécurité du cloud, attestées par les certifications CCSP (Certified Cloud Security Professional) ou CCSK (Certificate of Cloud Security Knowledge). ISO 27001, RGPD, Dora, PCI DSS. Maîtrise des outils collaboratifs Microsoft 365 et appétence pour les solutions d’IA générative. Compétences métiers Solides compétences en gestion des risques IT (y.c. résilience SI) et Cyber. Connaissance approfondie des normes de sécurité (ISO 27001, PCI-DSS, etc.) et des réglementations (RGPD, DORA, etc.). Soft Skills Excellentes capacités de communication orale et écrite, avec un sens de la synthèse. Aptitude à adapter son discours selon les interlocuteurs et à vulgariser des sujets complexes. Rigueur morale, intégrité et respect absolu de la confidentialité des informations sensibles. Capacité à fédérer et à embarquer les équipes autour des enjeux de sécurité. Aptitude à animer réunions, comités et sessions de sensibilisation. Capacité à travailler dans un environnement dynamique et en évolution rapide. 🤖 L’IA, une pratique quotidienne chez Estreem Chez Estreem, l’IA n’est pas un sujet de veille : c’est un outil de travail, pour tous les métiers. Elle nous aide à gagner du temps, à mieux analyser et à nous concentrer sur ce qui a le plus de valeur, dans un cadre sécurisé adapté aux exigences de nos clients bancaires. Nous recherchons des collaborateurs qui : ont déjà utilisé des outils d’IA générative dans un contexte professionnel et savent en parler concrètement (cas d’usage, résultats, limites) ; gardent un regard critique sur ce que produit l’IA, avec le réflexe de vérifier et de protéger les données sensibles ; identifient dans leur périmètre des opportunités d’automatisation ou d’amélioration, et les transforment en gains concrets. Informations complémentaires sur le posteCaractéristiques du poste Localisation : Toulouse Date d'entrée en poste : Dès que possible Type de contrat : CDI Télétravail : jusqu’à 10 jours par mois, dans la limite de 3 jours maximum par semaine. Statut niveau Cadre Rémunération & Avantages Possibilité de CET Carte SWILE (ticket restaurant) FMD (forfait mobilité douce) Épargne salariale PEE, PERCO, intéressement, abondement Nous nous inscrivons dans une démarche de qualité et recevrons chaque candidat avec bienveillance et respect. Pour rappel, ce poste est ouvert aux personnes en situation de handicap. Enfin, nous attachons une importance particulière à ce que nos futurs collaborateurs et collaboratrices agissent au quotidien avec responsabilité éthique et professionnelle. À tout moment pendant le processus de recrutement, les informations figurant sur votre CV, vos données d’identification et vos antécédents pourront être vérifiés.",
+      "source": "Groupe BPCE · Open Data",
+      "source_url": "https://recrutement.bpce.fr/job/senior-cyber-it-risk-analyst-h-f",
+      "source_key": "bpce",
+      "collection_method": "open_data",
+      "pathways": [
+        "CMSI"
+      ],
+      "observed_at": "2026-12-08T15:28:28+00:00",
+      "status": "source_present",
+      "status_origin": "bpce_export",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
+      "modified_at": "2026-12-07T14:08:59",
+      "salary_min": null,
+      "salary_max": null,
+      "remote_source": null
+    },
+    {
+      "id": "ESTREEM00047",
+      "title": "Cyber Defense Engineer (H/F)",
+      "company": "ESTREEM",
+      "family": "Consultant cybersécurité",
+      "contract": "CDI",
+      "source_contract": "CDI",
+      "domain": "Consultant cybersécurité",
+      "duration": null,
+      "duration_evidence": null,
+      "duration_note": null,
+      "education_level": "Bac+5",
+      "education_evidence": "Bac +5",
+      "education_note": "Champ degree de l’export BPCE.",
+      "study_stage": null,
+      "study_stage_evidence": null,
+      "requirements_method": "bpce_structured_and_text",
+      "locations": [
+        {
+          "city": "Paris",
+          "region": "Île-de-France",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Ile de France"
+          }
+        }
+      ],
+      "skills": [
+        "Agile",
+        "Cybersécurité",
+        "IAM"
+      ],
+      "description": "Estreem : la nouvelle référence du processing de paiements en Europe Née d’un partenariat stratégique entre deux grands groupes bancaires français, BNP Paribas et BPCE, Estreem est une fintech autonome lancée en février 2025. Son ambition : devenir le premier processeur de paiements souverain en France, capable d’opérer à l’échelle européenne. Dans un secteur des paiements en pleine transformation, Estreem se positionne comme un acteur de rupture, alliant sécurité, agilité technologique et compétitivité économique. L’objectif est clair : intégrer rapidement le TOP 3 des processeurs européens. Dotée d’une plateforme de nouvelle génération, Estreem couvre l’ensemble de la chaîne de valeur du processing carte, de l’édition logicielle à la gestion opérationnelle, en s’appuyant sur une infrastructure de pointe (cloud). Elle prend en charge tous les grands schemes de paiement (CB, Visa, Mastercard) ainsi que les nouveaux schemes européens, comme Wero. Pensée dès sa création pour rayonner au-delà des frontières françaises, Estreem vise à devenir un pilier de l’autonomie stratégique européenne dans le domaine des paiements. Les 3“E” d’Estreem résument son ADN : l’Excellence technologique, l’Expertise métier, une vision Européenne forte. 📍Où nous sommes : Paris, Lyon, Toulouse Plus d’informations sur Estreem et nos projets sont disponibles sur notre site web : Estreem | European Payment Processing for Banks Poste et missions💼 Votre rôle chez Estreem Rattaché(e) au SOC Manager, le Cyber Defense Engineer assure la surveillance de sécurité de la plateforme Estreem, qualifie les alertes et participe à la réponse aux incidents, en lien avec les équipes IT, Cloud, SRE et métiers, conformément aux standards de sécurité applicables. Vos responsabilités : Surveillance & détection Assurer la surveillance des événements de sécurité remontés par les outils en place (SIEM, EDR, etc.). Analyser, qualifier et prioriser les alertes selon leur criticité. Contribuer à la définition et à l’amélioration des règles de détection et des cas d’usage, en lien avec le SOC Manager. Gestion des incidents de sécurité Réaliser le second niveau sur les incidents de sécurité. Amélioration continue de la gestion des incidents de premier niveau et automatisation de ceux-ci au travers des fonctionnalités offertes par le SOAR. Documenter les analyses et contribuer à la rédaction des rapports d’incident. Escalader au SOC Manager les incidents dépassant son périmètre ou nécessitant une décision. Threat Intelligence & Hunting Contribuer aux activités de threat hunting régulières. Suivre les sources de threat intelligence pertinentes pour le secteur monétique. Identifier les menaces, TTPs et vecteurs d’attaque pertinents pour l’environnement Estreem. Outillage &; intégration Participer à l’intégration des nouvelles sources de logs dans les outils SOC (SIEM/SOAR). Contribuer à l’exploitation quotidienne et au tuning des outils de sécurité (SIEM, EDR, SOAR). Gouvernance & documentation Contribuer à la rédaction et à la mise à jour des procédures et playbooks SOC. Participer aux audits de sécurité internes et externes. Contexte et environnement technique Le Cyber Defense Engineer évolue dans un environnement dual, typique du secteur bancaire et des paiements par carte : Un environnement IT Corporate classique (postes de travail, messagerie et outils collaboratifs en mode SaaS, infrastructure Windows et Linux). Une plateforme de paiement critique, hébergée en mode cloud hybride, reposant sur une architecture de microservices conteneurisés et orchestrés, exposée via des API internes et externes. Le Cyber Defense Engineer supervise et analyse les événements de sécurité des environnements critiques (réseau, systèmes, applications, cloud, IAM et HSM). Profil et compétences requises🎯Votre profil Nous recherchons avant tout un profil ayant une expérience significative au sein d’un SOC, avec une forte expertise en analyse d’incidents, détection des menaces et opérations de cybersécurité. Bac+5 en cybersécurité, informatique, réseaux ou formation équivalente Minimum 7 ans d'expérience sur un poste similaire Français courant (C2), Anglais professionnel (B2-C1) 📌 Compétences clés requises Compétences techniques Connaissance des outils SOC : SIEM, EDR/xDR, SOAR (une première expérience opérationnelle est un plus). Compréhension des logs d’infrastructure (Active Directory, firewall, proxy, switch, virtualisation, OS Linux/Windows). Notions sur les environnements Cloud/SaaS (Microsoft 365, Entra ID, Intune) et PaaS (Kubernetes/OpenShift). Bases en analyse d’incidents et en lecture de logs réseau/système. Connaissance du framework MITRE ATT&CK ; sensibilité aux référentiels PCI-DSS, NIST et ISO 27001 appréciée. Compétences métiers Analyse et qualification d’alertes de sécurité. Investigation sur incidents de sécurité (niveau 2/3). Rédaction de rapports et de documentation technique claire. Contribution à l’amélioration continue des capacités de détection. Soft skills Rigueur et sens de l’analyse. Curiosité technique et capacité d’apprentissage rapide, dans un environnement agile. Autonomie et capacité à travailler en équipe. Bonne communication, y compris avec des interlocuteurs non techniques. Capacité à évoluer dans un contexte mouvant, où les outils et le périmètre se construisent progressivement. 💡 Ce que nous valorisons Un mindset produit : impact, sens utilisateur, qualité durable. Capacité à challenger et à prendre du recul. La curiosité : envie d’apprendre et d’évoluer. Informations complémentaires sur le poste Caractéristiques du poste Localisation : Paris Date d'entrée en poste : Dès que possible Type de contrat : CDI Télétravail : jusqu’à 10 jours par mois, dans la limite de 3 jours maximum par semaine. Statut niveau Cadre Rémunération & Avantages Possibilité de CET Carte SWILE (ticket restaurant) FMD (forfait mobilité douce) Épargne salariale PEE, PERCO, intéressement, abondement Nous nous inscrivons dans une démarche de qualité et recevrons chaque candidat avec bienveillance et respect. Pour rappel, ce poste est ouvert aux personnes en situation de handicap. Enfin, nous attachons une importance particulière à ce que nos futurs collaborateurs et collaboratrices agissent au quotidien avec responsabilité éthique et professionnelle. À tout moment pendant le processus de recrutement, les informations figurant sur votre CV, vos données d’identification et vos antécédents pourront être vérifiés.",
+      "source": "Groupe BPCE · Open Data",
+      "source_url": "https://recrutement.bpce.fr/job/cyber-defense-engineer-h-f",
+      "source_key": "bpce",
+      "collection_method": "open_data",
+      "pathways": [
+        "CMSI"
+      ],
+      "observed_at": "2026-12-08T15:28:28+00:00",
+      "status": "source_present",
+      "status_origin": "bpce_export",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
+      "modified_at": "2026-12-07T14:07:13",
+      "salary_min": null,
+      "salary_max": null,
+      "remote_source": null
+    },
     {
       "id": "CEAPC05719",
       "title": "Responsable Projets Etudes Data (H/F)",
@@ -167,10 +320,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-05T14:39:04",
       "salary_min": null,
       "salary_max": null,
@@ -216,10 +369,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-03T17:08:09",
       "salary_min": null,
       "salary_max": null,
@@ -270,10 +423,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-03T15:24:13",
       "salary_min": null,
       "salary_max": null,
@@ -319,10 +472,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-03T14:31:15",
       "salary_min": null,
       "salary_max": null,
@@ -371,64 +524,11 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-03T11:01:24",
-      "salary_min": null,
-      "salary_max": null,
-      "remote_source": null
-    },
-    {
-      "id": "CASDEN01447",
-      "title": "PRODUCT OWNER - DM PRODUCTION BANCAIRE F/H",
-      "company": "Casden - Banque Populaire",
-      "family": "Product Owner",
-      "contract": "CDI",
-      "source_contract": "CDI",
-      "domain": "Product Owner",
-      "duration": null,
-      "duration_evidence": null,
-      "duration_note": null,
-      "education_level": "Bac+5",
-      "education_evidence": "Bac +5",
-      "education_note": "Champ degree de l’export BPCE.",
-      "study_stage": null,
-      "study_stage_evidence": null,
-      "requirements_method": "bpce_structured_and_text",
-      "locations": [
-        {
-          "city": "Champs sur Marne",
-          "region": "Île-de-France",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Ile de France"
-          }
-        }
-      ],
-      "skills": [
-        "Agile",
-        "Excel",
-        "Jira",
-        "Recette / tests",
-        "SQL"
-      ],
-      "description": "Envie d'une aventure à taille humaine au sein d'un collectif animé par la satisfaction de nos sociétaires ? Rejoignez la CASDEN Banque Populaire, Banque coopérative de la Fonction Publique. Outre nos activités bancaires - épargne, crédit et caution - nous menons une politique d'engagement sociétal forte, notamment dans l'éducation, la recherche, la culture, la santé, et l'économie sociale et solidaire. L'appartenance au Groupe BPCE - 2ème Groupe bancaire français vous permettra de construire votre carrière dans un univers varié aux multiples métiers et de relever de nombreux défis. Au quotidien, nous encourageons l'autonomie, la co-construction, la culture de l'innovation et donnons du sens à la mission de nos collaborateurs. Poste et missions Rattaché(e) à la Direction des Services Informatiques, dans le domaine métier Risques Clients & Finance, vous aurez la responsabilité de servir les besoins SI de l’entreprise sur les 2 périmètres suivants : Les Risques dont les projets réglementaires se réalisent souvent avec BPCE-SA, la gestion des défauts et la notation des clients La Finance avec la gestion des moyens de paiements et les applications nécessaires à la comptabilité, le contrôle de gestion et la gestion financière. A ce titre, vos principales missions : Assurer la responsabilité d'un portefeuille d'applications du domaine Risques Clients et Finance. Garantir l'adéquation permanente des applications aux besoins métiers et aux orientations de la DSI Identifier les opportunités d'amélioration, les risques fonctionnels et les enjeux d'obsolescence Contribuer à la définition et à l'exécution de la feuille de route des applications Gérer et prioriser le backlog Piloter le backlog des demandes d'évolutions et de corrections Prioriser les sujets en concertation avec les métiers et le responsable de domaine Aider à l'arbitrage entre les besoins correctifs, réglementaires, techniques et fonctionnels Préparer les comités de priorisation et assurer le suivi des décisions Veiller à la bonne prise en charge des demandes jusqu'à leur mise en production Prendre en charge les projets de taille limitée Assurer le pilotage de projets applicatifs de taille limitée sur votre périmètre Coordonner les différents intervenants (métiers, Business Analysts, développeurs, architectes, production, éditeurs et intégrateurs) Suivre les plannings, les risques, les dépendances et les plans d'actions Garantir le respect des engagements en matière de coûts, délais et qualité Organiser avec la squad et les autres domaines / centre de services les phases de recette de déploiement et d'accompagnement au changement Contribuer au pilotage des réalisations Participer aux cérémonies Agile et aux instances de suivi Suivre l'avancement des travaux et faciliter la résolution des points de blocage Veiller à la qualité des livrables et à leur conformité avec les attentes exprimées Assurer la relation avec les métiers et les partenaires Être l'interlocuteur privilégié des métiers sur votre périmètre applicatif Assurer le suivi des engagements pris vis-à-vis des utilisateurs Participer aux échanges avec les éditeurs et partenaires externes Contribuer à l'amélioration continue des processus du domaine Production bancaire Profil et compétences requises De formation supérieure Bac+5 en Informatique ou Ingénieur, nous recherchons un profil disposant d'une expérience significative dans le pilotage applicatif, la gestion de backlog ou la conduite de projets en environnement bancaire. Vous connaissez le domaine bancaire avec au minimum 3 ans d’expérience dans les risques et la finance bancaire. Vous avez déjà travaillé sur des projets informatiques concernant la notation Bâloise et les moyens de paiement SEPA. Vous avez de bonnes qualités de rédaction et de bonnes qualités de communication. Orienté clients, vous avez une bonne capacité d’organisation et vous êtes méthodique. Vous savez respecter vos engagements, les délais et les objectifs fixés. Vous avez une expérience significative de 5 à 7 ans dans le rôle de Product Owner et vous maîtrisez les méthodes agiles Vous avez de l’appétence pour l’acquisition de nouvelles connaissances sur un SI bancaire. Compétences techniques & fonctionnelles sur le domaine de la finance et des risques financiers sont un atout pour échanger avec le business analyst, les développeurs et les métiers Une connaissance de l'un ou plusieurs des domaines suivants serait particulièrement appréciée : Processus comptable, des moyens de paiement SEPA et de la notation Bâloise ; Outils JIRA, REDMINE et CONFLUENCE ; Progiciel EPE de Sopra Banking Software (SBS) ; Progiciel AFAH de AXWAY ; Requêtage SQL dans des bases de données ; Les outils bureautiques de Microsoft Office (Excel, PowerPoint, etc) et VISIO ; Environnement bancaire BPCE. Qualités attendues : Sens des priorités et capacité d'arbitrage ; Vision produit et orientation valeur métier ; Leadership et capacité à coordonner des acteurs multiples ; Forte culture du résultat ; Excellentes capacités de communication et de négociation ; Esprit d'analyse et de synthèse ; Autonomie et sens des responsabilités. On ne fait pas de « différences », on recrute selon les compétences. La CASDEN Banque Populaire s’engage en faveur de la diversité et de la mixité. Informations complémentaires sur le poste Poste basé à Champs-sur-Marne à 5 min à pied du RER A - sortie Noisy-Champs Forfait jours : 200,5 jours travaillés (26 CP + 22.5 RTT) Rémunération brute annuelle fixe sur 12 mois selon profil + intéressement + participation Télétravail possible (8 jours par mois) Remboursement transports en commun à 75% Soucieuse de la qualité de vie au travail, la CASDEN met à disposition de ses collaborateurs une salle de sport ou encore un restaurant d'entreprise au sein de ses locaux. Pour renforcer l'esprit l'équipe, nous vous proposons régulièrement de participer à des challenges sportifs CASDEN et Groupe BPCE, ou encore des adhésions à des organisations associatives ou sportives.",
-      "source": "Groupe BPCE · Open Data",
-      "source_url": "https://recrutement.bpce.fr/job/product-owner-dm-production-bancaire-f-h",
-      "source_key": "bpce",
-      "collection_method": "open_data",
-      "pathways": [
-        "CMSI"
-      ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
-      "status": "source_present",
-      "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
-      "modified_at": "2026-12-03T09:49:59",
       "salary_min": null,
       "salary_max": null,
       "remote_source": null
@@ -544,10 +644,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-02T17:26:02",
       "salary_min": null,
       "salary_max": null,
@@ -714,10 +814,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-02T16:00:43",
       "salary_min": null,
       "salary_max": null,
@@ -763,10 +863,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-02T13:16:00",
       "salary_min": null,
       "salary_max": null,
@@ -815,10 +915,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-30T15:18:01",
       "salary_min": null,
       "salary_max": null,
@@ -865,115 +965,11 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-30T12:21:33",
-      "salary_min": null,
-      "salary_max": null,
-      "remote_source": null
-    },
-    {
-      "id": "BPCE_INFO01995",
-      "title": "Chef de Projets IT (F/H)",
-      "company": "BPCE Solutions Informatiques",
-      "family": "Chef de projet SI",
-      "contract": "CDI",
-      "source_contract": "CDI",
-      "domain": "Chef de projet SI",
-      "duration": null,
-      "duration_evidence": null,
-      "duration_note": null,
-      "education_level": "> Bac+5",
-      "education_evidence": "> Bac +5",
-      "education_note": "Champ degree de l’export BPCE.",
-      "study_stage": null,
-      "study_stage_evidence": null,
-      "requirements_method": "bpce_structured_and_text",
-      "locations": [
-        {
-          "city": "Paris",
-          "region": "Île-de-France",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Ile de France"
-          }
-        }
-      ],
-      "skills": [
-        "Agile",
-        "Gestion de projet",
-        "SQL"
-      ],
-      "description": "BPCE Solutions Informatiques, entreprise dynamique et innovante, fait partie du groupe BPCE, 2ᵉ groupe bancaire français. Nos 2 600 collaborateurs, présents dans 19 villes en France, imaginent et inventent des solutions SI pour faciliter le quotidien des utilisateurs des Caisses d’Epargne, des Banques Populaires et de plusieurs autres filiales. Entreprise humaine et engagée, BPCE SI est certifiée Great Place to Work® 2026 et fière de l’être. Sa politique de responsabilité sociale porte des sujets clés comme la mixité, la diversité, le handicap, la qualité de vie au travail et le développement durable. Plus de 80 métiers sont représentés au sein de BPCE SI et plus de 50 technologies et langages de développement sont utilisés dans nos solutions bancaires ! Passionné(e) par l’informatique et en quête de nouveaux challenges ? Rejoignez nos équipes d’experts et intervenez sur des projets innovants, en utilisant les dernières tendances technologiques : IA générative, Cloud, DevOps… Alors, pour booster votre carrière et profiter de la diversité des terrains de jeu proposés par BPCE Solutions Informatiques et le groupe BPCE, rejoignez-nous ! Poste et missions Au sein de la DSI CEGC, rattachée à la Plateforme Assurance de Personnes de BPCE Solutions Informatiques, vous interviendrez en tant que Chef de projet sur les produits du périmètre des « Professionnels de l’Immobilier ». La DSI CEGC développe et maintient les applications pour différents domaines, dont le Retail, les Entreprises et les Professionnels de l’Immobilier, la gestion des sinistres, la finance, les risques et la Data. Vous accompagnerez les squads agiles pluridisciplinaires selon les priorités des projets engagés, notamment la squad KYC Corporate, qui a pour objectif d’industrialiser la connaissance des clients corporate de la CEGC, et la squad dédiée au développement du nouvel extranet commun. Déplacements ponctuels possibles en région hors IDF et à Porto. Mission À partir des cadrages réalisés, vous pilotez les projets des squads jusqu’à leur mise en production, puis contribuez au suivi du Run. En lien étroit avec le Manager de Produit et les équipes, vous veillez à l’adéquation des solutions aux besoins métier et au suivi des engagements de budget, de livraison et de qualité. Vous encouragez l’autonomie et la responsabilisation des contributeurs, sans exercer de responsabilité hiérarchique directe sur les membres des squads. Pilotage des projets et suivi du Run Piloter les projets du périmètre, des cadrages réalisés jusqu’à leur mise en production. Suivre les engagements de livraison et de qualité, ainsi que le budget, avec l’appui du PMO pour le suivi budgétaire. Identifier et gérer les risques, les alertes et les dépendances susceptibles d’affecter les projets. Coordination et animation transverse Coordonner les contributions des deux squads et faciliter la coopération entre les interlocuteurs métier et IT. Suivre les obstacles rencontrés par les équipes, mobiliser les parties prenantes utiles à leur résolution et veiller au suivi des actions. Préparer et présenter les supports à destination des comités d’arbitrages métiers ou techniques (comité d’engagement SI, comité de pilotage, comité de suivi des projets, comité technique et architecture…) Amélioration continue et environnement technique Identifier avec les équipes les irritants et les difficultés récurrentes, et rechercher des pistes pour améliorer la fluidité des activités. Travailler avec le Tech Lead et l’Architecte pour favoriser la bonne exploitation des assets communs disponibles chez BPCE Solutions Informatiques. Prendre en compte les enjeux d’exploitation, de production et d’architecture dans le pilotage des projets. Coordonner, lorsque nécessaire, les interactions avec les contributeurs métier et techniques extérieurs aux deux squads, notamment les deux squads portant des projets en adhérence. Organisation et principales interfaces Au niveau du produit, vous travaillez avec le Manager de Produit, qui relaie notamment la stratégie de la direction, et avec le PMO, qui vous accompagne dans le suivi budgétaire. Au sein des squads, vous coopérez avec le Scrum Master, les Business Analysts, le Tech Lead et les développeurs côté IT, ainsi qu’avec les Product Owners côté métier. Intégrés aux squads, ces derniers contribuent à une collaboration étroite avec les métiers. Vous pouvez également être en relation avec des contributeurs métier et techniques d’autres entités du Groupe, notamment BPCE SA, BPCE-IT et d’autres plateformes de BPCE Solutions Informatiques. Profil et compétences requises Formation et expérience Formation Bac+5, ingénieur ou équivalent. Expérience significative en gestion de projets IT. Expérience des pratiques agiles, idéalement dans un contexte bancaire ou assurance. Compétences professionnelles Maîtrise du pilotage de projet et de la coordination d’équipes transverses. Capacité à suivre les risques, les alertes, les dépendances, les engagements de livraison et la qualité. Compréhension des enjeux de production, du Run et de l’architecture des systèmes d’information. Connaissances techniques attendues en API, SQL et DevOps. Capacité à communiquer sur des sujets de conformité et à adapter son discours à des interlocuteurs variés. Sensibilité aux démarches d’amélioration continue et aptitude à faire progresser les modes de fonctionnement collectifs. Qualités relationnelles et posture Leadership d’influence et capacité à mobiliser sans exercer d’autorité hiérarchique. Écoute, excellent relationnel et communication claire. Rigueur, sens de l’organisation, esprit d’analyse et esprit critique. Capacité à encourager l’initiative, la délégation et la responsabilisation des contributeurs. Résilience et capacité à gérer les situations de tension ou les aléas. Curiosité, dynamisme et orientation vers les résultats, la qualité et la valeur métier. Intérêt à la fois pour la construction de nouvelles solutions et pour la qualité du Run. Informations complémentaires sur le poste Organisation du temps de travail : Poste en forfait jours. Notre processus de recrutement se déroule en 3 phases : • Un échange téléphonique avec nos équipes RH afin de comprendre votre projet professionnel • Un échange en visio ou sur site avec nos équipes RH pour faire plus ample connaissance et présenter nos projets • Un échange en visio ou sur site avec le/la futur/e manager et éventuellement votre future équipe Nos avantages ? 🤝BPCE SI, c'est un cadre de travail agréable avec un accompagnement de proximité, des formations, de multiples évolutions possibles au sein du groupe. 🎈 Un package de rémunération attrayant comprenant une part variable sur objectif individuel et une prime d’intéressement. 🚉 80 % de prise en charge des frais de transports en commun ! ☀️ Environ 9 semaines de congés annuels (congés et RTT) 💻 Travail hybride ! 30 jours de télétravail par trimestre et flexibilité des horaires 🤝Une politique familiale, des aides et une flexibilité pour les collaborateurs aidants, les parents et futurs parents. 💡 Accès à un Plan Epargne Entreprise avec abondement ! Et un très bon niveau de protection sociale. 🎳 Un CSE actif ! Des locaux attractifs et des comités d'animations par site. Et bien plus encore ! Nous pourrons en discuter en entretien ! A bientôt ! L'équipe RH",
-      "source": "Groupe BPCE · Open Data",
-      "source_url": "https://recrutement.bpce.fr/job/chef-de-projets-it-f-h",
-      "source_key": "bpce",
-      "collection_method": "open_data",
-      "pathways": [
-        "CMSI"
-      ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
-      "status": "source_present",
-      "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
-      "modified_at": "2026-11-27T15:37:16",
-      "salary_min": null,
-      "salary_max": null,
-      "remote_source": null
-    },
-    {
-      "id": "BPCESEF02807",
-      "title": "Chargé(e) Coordination Commerciale – Data Analyst (F/H)",
-      "company": "BPCE Financement",
-      "family": "Data Analyst",
-      "contract": "CDI",
-      "source_contract": "CDI",
-      "domain": "Data Analyst",
-      "duration": null,
-      "duration_evidence": null,
-      "duration_note": null,
-      "education_level": "Bac+3",
-      "education_evidence": "Bac +3",
-      "education_note": "Champ degree de l’export BPCE.",
-      "study_stage": null,
-      "study_stage_evidence": null,
-      "requirements_method": "bpce_structured_and_text",
-      "locations": [
-        {
-          "city": "Paris",
-          "region": "Île-de-France",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Ile de France"
-          }
-        }
-      ],
-      "skills": [
-        "Dataiku",
-        "Excel",
-        "Power BI",
-        "Python",
-        "SQL"
-      ],
-      "description": "Envie d’embarquer pour une nouvelle aventure professionnelle ? Rejoignez BPCE Financement ! Qui sommes-nous ? BPCE Financement est le premier acteur bancaire sur le marché du crédit à la consommation en France, offrant une gamme variée de solutions adaptées aux clients des réseaux coopératifs des Banques Populaires et Caisses d’Épargne notamment des prêts personnels et des crédits renouvelables. Rejoindre BPCE Financement, c’est intégrer une entreprise à taille humaine au sein du deuxième groupe bancaire en France, qui compte près de 105 000 collaborateurs. Poste et missions Au sein de la Direction Commerciale de BPCE Financement, vous rejoignez la Coordination Commerciale, une équipe à taille humaine de 5 collaborateurs au cœur du pilotage de la performance et de l’accompagnement des équipes commerciales. En tant que chargé(e) de Coordination Commerciale Data Analyst, votre mission principale consiste à valoriser la donnée pour produire des analyses et des outils de pilotage au service de la performance commerciale. Vous travaillez en étroite collaboration avec les équipes Data et SI et contribuez aux projets transverses liés à la donnée et au reporting. Au quotidien, vous serez amené à : • Produire des analyses et études commerciales en réponse aux besoins métiers, afin d’identifier les tendances et leviers de développement. • Concevoir et faire évoluer les outils de pilotage, les indicateurs clés et les tableaux de bord, notamment sous Power BI. • Garantir la fiabilité des données en assurant leur contrôle, leur cohérence et la résolution des anomalies. • Automatiser et rationaliser les reportings afin de fiabiliser les traitements et gagner en efficacité. • Accompagner la prise de décision en analysant les résultats et en restituant des constats et recommandations opérationnelles. • Piloter ou contribuer à des projets transverses liés à la donnée, au reporting et à l’évolution des dispositifs de pilotage tels que le suivi de l’activité des vendeurs ou la refonte des Eléments De Structure (EDS). • Accompagner les utilisateurs dans l’appropriation des outils, indicateurs et bonnes pratiques. • Contribuer aux activités de la Coordination Commerciale et aux travaux collectifs de l’équipe. Profil et compétences requises Vos atouts pour réussir : De formation supérieure Bac +3 à Bac +5 en data analyse, statistiques, informatique décisionnelle, pilotage de la performance ou domaine équivalent, vous disposez d’une expérience en analyse de données et pilotage d’activité. Une connaissance des environnements commerciaux, bancaires ou financiers constitue un atout. Pour réussir pleinement dans ce poste, vous disposez des compétences suivantes : • Maîtrise de SQL et Python pour l’exploitation et l’analyse des données. • Maîtrise de Power BI et de la datavisualisation. • Très bonne maîtrise d’Excel. • Pratique de Dataiku ; la connaissance de VBA est un plus. • Solides compétences en contrôle et fiabilisation des données. • Capacité à traduire un besoin métier en indicateurs, analyses et outils de pilotage. • Capacité à analyser, synthétiser et restituer des résultats de manière claire et opérationnelle. • Bonne compréhension des enjeux de performance et de développement commercial. • Intérêt pour les usages de l’intelligence artificielle appliqués à la donnée et à l’automatisation. • Capacité à piloter des projets transverses associant équipes métiers, Data et SI. Par ailleurs, vous êtes reconnu.e pour : • Votre rigueur, votre organisation et votre fiabilité. • Votre esprit d’analyse, votre curiosité et votre capacité à prendre du recul. • Votre sens du service et votre orientation solutions. • Votre capacité à prioriser et à gérer plusieurs sujets en parallèle dans les délais impartis. • Votre autonomie, votre proactivité et votre sens de l’initiative. • Votre aisance relationnelle, votre pédagogie, votre capacité à communiquer clairement et à vous adapter à vos interlocuteurs. • Votre goût du travail en équipe et votre bonne humeur.",
-      "source": "Groupe BPCE · Open Data",
-      "source_url": "https://recrutement.bpce.fr/job/chargee-coordination-commerciale-data-analyst-f-h",
-      "source_key": "bpce",
-      "collection_method": "open_data",
-      "pathways": [
-        "ID"
-      ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
-      "status": "source_present",
-      "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
-      "modified_at": "2026-11-27T15:19:34",
       "salary_min": null,
       "salary_max": null,
       "remote_source": null
@@ -1021,10 +1017,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-27T13:55:43",
       "salary_min": null,
       "salary_max": null,
@@ -1075,10 +1071,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-26T16:12:33",
       "salary_min": null,
       "salary_max": null,
@@ -1128,10 +1124,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-26T12:57:28",
       "salary_min": null,
       "salary_max": null,
@@ -1180,10 +1176,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-25T14:44:29",
       "salary_min": null,
       "salary_max": null,
@@ -1232,10 +1228,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-25T14:36:51",
       "salary_min": null,
       "salary_max": null,
@@ -1279,10 +1275,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-25T11:10:13",
       "salary_min": null,
       "salary_max": null,
@@ -1431,10 +1427,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-24T17:39:24",
       "salary_min": null,
       "salary_max": null,
@@ -1482,10 +1478,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-24T16:50:28",
       "salary_min": null,
       "salary_max": null,
@@ -1530,10 +1526,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-24T11:08:52",
       "salary_min": null,
       "salary_max": null,
@@ -1582,10 +1578,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-24T09:07:59",
       "salary_min": null,
       "salary_max": null,
@@ -1633,111 +1629,11 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-23T15:29:46",
-      "salary_min": null,
-      "salary_max": null,
-      "remote_source": null
-    },
-    {
-      "id": "ESTREEM00048",
-      "title": "Senior Cyber & IT Risk Analyst (H/F)",
-      "company": "ESTREEM",
-      "family": "Consultant cybersécurité",
-      "contract": "CDI",
-      "source_contract": "CDI",
-      "domain": "Consultant cybersécurité",
-      "duration": null,
-      "duration_evidence": null,
-      "duration_note": null,
-      "education_level": "Bac+5",
-      "education_evidence": "Bac +5",
-      "education_note": "Champ degree de l’export BPCE.",
-      "study_stage": null,
-      "study_stage_evidence": null,
-      "requirements_method": "bpce_structured_and_text",
-      "locations": [
-        {
-          "city": "Toulouse",
-          "region": "Occitanie",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Occitanie"
-          }
-        }
-      ],
-      "skills": [
-        "Cybersécurité"
-      ],
-      "description": "Estreem : la nouvelle référence du processing de paiements en Europe Née d’un partenariat stratégique entre deux grands groupes bancaires français, BNP Paribas et BPCE, Estreem est une fintech autonome lancée en février 2025. Son ambition : devenir le premier processeur de paiements souverain en France, capable d’opérer à l’échelle européenne. Dans un secteur des paiements en pleine transformation, Estreem se positionne comme un acteur de rupture, alliant sécurité, agilité technologique et compétitivité économique. L’objectif est clair : intégrer rapidement le TOP 3 des processeurs européens. Dotée d’une plateforme de nouvelle génération, Estreem couvre l’ensemble de la chaîne de valeur du processing carte, de l’édition logicielle à la gestion opérationnelle, en s’appuyant sur une infrastructure de pointe (cloud). Elle prend en charge tous les grands schemes de paiement (CB, Visa, Mastercard) ainsi que les nouveaux schemes européens, comme Wero. Pensée dès sa création pour rayonner au-delà des frontières françaises, Estreem vise à devenir un pilier de l’autonomie stratégique européenne dans le domaine des paiements. Les 3“E” d’Estreem résument son ADN : l’Excellence technologique, l’Expertise métier, une vision Européenne forte. 📍Où nous sommes : Paris, Lyon, Toulouse Plus d’informations sur Estreem et nos projets sont disponibles sur notre site web : Estreem | European Payment Processing for Banks Poste et missions💼 Votre rôle chez Estreem Rattaché directement au Cyber & IT Risks Director, le/la Senior Cyber & IT Risk Analyst aura pour objectifs majeurs l’identification, l’évaluation, le pilotage et le reporting des risques Cyber et IT (y.c. résilience SI) liées aux systèmes d’information en conformité avec les exigences de place (DORA, PCI DSS, NIST, IBM FS Cloud, ISO 27001…) et les standards de l’entreprise. Sa capacité à collaborer efficacement avec l’équipe Security IT du pôle Technology sera également un facteur déterminant pour garantir un haut niveau de sécurité à l’ensemble des systèmes d’information. L’ensemble des activités d’ESTREEM seront couvertes : Edition logiciel Exploitation logiciel Gestion des opérations de paiements Vos responsabilités : Réaliser les analyses concernant notamment les risques liés à la cybersécurité, à l’exploitation, à la résilience IT ainsi qu’au développement : la probabilité d’occurrence, les impacts opérationnels, les dispositifs de maitrise de risque associés. Alimenter et maintenir la cartographie des risques de l’entreprise afin de garantir une vision et une consolidation à jour. Piloter les plans de remédiation et suivre l’avancement des actions d’atténuation des risques. Contribuer à la formalisation et à l’évolution des politiques de cybersécurité, de résilience IT, de développement et d’exploitation des SI en s’appuyant notamment sur les différents référentiels réglementaires ou de place et en tenant compte des objectifs de l’entreprise ainsi que des contraintes technologiques et/ou économiques. Analyser les incidents Cyber et IT, participer aux analyses des causes et suivre la mise en œuvre des actions correctrices. Assurer le reporting réglementaire associé. Apporter son support aux audits de conformité et de certification en collaboration avec l’équipe IT Security. Contribuer activement à la diffusion et au développement de la culture Risques Cyber et IT auprès de l’ensemble des collaborateurs, en menant par exemple des actions de sensibilisation, de communication et de formation adaptées. Assurer une veille active sur les évolutions technologiques, règlementaires et sur l’évolution des menaces afin de maintenir une expertise de haut niveau pour rester à jour sur les évolutions du secteur. Collaborer avec l’équipe IT Security et les Direction métiers pour renforcer la résilience des systèmes d’information, contribuer aux exercices de continuité d’activité, analyser les résultats et recommander des actions d’amélioration. Profil et compétences requises🎯Votre profil Diplôme d’ingénieur - Bac+5 - Master avec une spécialisation dans un secteur technique ou un équivalent avec une école spécialisée. Expérience d’au moins 10 ans dans la Tech et la sécurité avec au minimum 5 ans sur un poste similaire de Senior Cyber & IT Risks. Français courant (C2), Anglais professionnel (B2-C1). 📌 Compétences clés requises Compétences techniques & Réglementaires Certification CISSP (Certified Information Systems Security Professional) recommandée. Compétences en sécurité du cloud, attestées par les certifications CCSP (Certified Cloud Security Professional) ou CCSK (Certificate of Cloud Security Knowledge). ISO 27001, RGPD, Dora, PCI DSS. Maîtrise des outils collaboratifs Microsoft 365 et appétence pour les solutions d’IA générative. Compétences métiers Solides compétences en gestion des risques IT (y.c. résilience SI) et Cyber. Connaissance approfondie des normes de sécurité (ISO 27001, PCI-DSS, etc.) et des réglementations (RGPD, DORA, etc.). Soft Skills Excellentes capacités de communication orale et écrite, avec un sens de la synthèse. Aptitude à adapter son discours selon les interlocuteurs et à vulgariser des sujets complexes. Rigueur morale, intégrité et respect absolu de la confidentialité des informations sensibles. Capacité à fédérer et à embarquer les équipes autour des enjeux de sécurité. Aptitude à animer réunions, comités et sessions de sensibilisation. Capacité à travailler dans un environnement dynamique et en évolution rapide. 🤖 L’IA, une pratique quotidienne chez Estreem Chez Estreem, l’IA n’est pas un sujet de veille : c’est un outil de travail, pour tous les métiers. Elle nous aide à gagner du temps, à mieux analyser et à nous concentrer sur ce qui a le plus de valeur, dans un cadre sécurisé adapté aux exigences de nos clients bancaires. Nous recherchons des collaborateurs qui : ont déjà utilisé des outils d’IA générative dans un contexte professionnel et savent en parler concrètement (cas d’usage, résultats, limites) ; gardent un regard critique sur ce que produit l’IA, avec le réflexe de vérifier et de protéger les données sensibles ; identifient dans leur périmètre des opportunités d’automatisation ou d’amélioration, et les transforment en gains concrets. Informations complémentaires sur le posteCaractéristiques du poste Localisation : Toulouse Date d'entrée en poste : Dès que possible Type de contrat : CDI Télétravail : jusqu’à 10 jours par mois, dans la limite de 3 jours maximum par semaine. Statut niveau Cadre Rémunération & Avantages Possibilité de CET Carte SWILE (ticket restaurant) FMD (forfait mobilité douce) Épargne salariale PEE, PERCO, intéressement, abondement Nous nous inscrivons dans une démarche de qualité et recevrons chaque candidat avec bienveillance et respect. Pour rappel, ce poste est ouvert aux personnes en situation de handicap. Enfin, nous attachons une importance particulière à ce que nos futurs collaborateurs et collaboratrices agissent au quotidien avec responsabilité éthique et professionnelle. À tout moment pendant le processus de recrutement, les informations figurant sur votre CV, vos données d’identification et vos antécédents pourront être vérifiés.",
-      "source": "Groupe BPCE · Open Data",
-      "source_url": "https://recrutement.bpce.fr/job/senior-cyber-it-risk-analyst-h-f",
-      "source_key": "bpce",
-      "collection_method": "open_data",
-      "pathways": [
-        "CMSI"
-      ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
-      "status": "source_present",
-      "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
-      "modified_at": "2026-11-23T09:48:38",
-      "salary_min": null,
-      "salary_max": null,
-      "remote_source": null
-    },
-    {
-      "id": "ESTREEM00047",
-      "title": "Cyber Defense Engineer (H/F)",
-      "company": "ESTREEM",
-      "family": "Consultant cybersécurité",
-      "contract": "CDI",
-      "source_contract": "CDI",
-      "domain": "Consultant cybersécurité",
-      "duration": null,
-      "duration_evidence": null,
-      "duration_note": null,
-      "education_level": "Bac+5",
-      "education_evidence": "Bac +5",
-      "education_note": "Champ degree de l’export BPCE.",
-      "study_stage": null,
-      "study_stage_evidence": null,
-      "requirements_method": "bpce_structured_and_text",
-      "locations": [
-        {
-          "city": "Paris",
-          "region": "Île-de-France",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Ile de France"
-          }
-        }
-      ],
-      "skills": [
-        "Agile",
-        "Cybersécurité",
-        "IAM"
-      ],
-      "description": "Estreem : la nouvelle référence du processing de paiements en Europe Née d’un partenariat stratégique entre deux grands groupes bancaires français, BNP Paribas et BPCE, Estreem est une fintech autonome lancée en février 2025. Son ambition : devenir le premier processeur de paiements souverain en France, capable d’opérer à l’échelle européenne. Dans un secteur des paiements en pleine transformation, Estreem se positionne comme un acteur de rupture, alliant sécurité, agilité technologique et compétitivité économique. L’objectif est clair : intégrer rapidement le TOP 3 des processeurs européens. Dotée d’une plateforme de nouvelle génération, Estreem couvre l’ensemble de la chaîne de valeur du processing carte, de l’édition logicielle à la gestion opérationnelle, en s’appuyant sur une infrastructure de pointe (cloud). Elle prend en charge tous les grands schemes de paiement (CB, Visa, Mastercard) ainsi que les nouveaux schemes européens, comme Wero. Pensée dès sa création pour rayonner au-delà des frontières françaises, Estreem vise à devenir un pilier de l’autonomie stratégique européenne dans le domaine des paiements. Les 3“E” d’Estreem résument son ADN : l’Excellence technologique, l’Expertise métier, une vision Européenne forte. 📍Où nous sommes : Paris, Lyon, Toulouse Plus d’informations sur Estreem et nos projets sont disponibles sur notre site web : Estreem | European Payment Processing for Banks Poste et missions💼 Votre rôle chez Estreem Rattaché(e) au SOC Manager, le Cyber Defense Engineer assure la surveillance de sécurité de la plateforme Estreem, qualifie les alertes et participe à la réponse aux incidents, en lien avec les équipes IT, Cloud, SRE et métiers, conformément aux standards de sécurité applicables. Vos responsabilités : Surveillance & détection Assurer la surveillance des événements de sécurité remontés par les outils en place (SIEM, EDR, etc.). Analyser, qualifier et prioriser les alertes selon leur criticité. Contribuer à la définition et à l’amélioration des règles de détection et des cas d’usage, en lien avec le SOC Manager. Gestion des incidents de sécurité Réaliser le second niveau sur les incidents de sécurité. Amélioration continue de la gestion des incidents de premier niveau et automatisation de ceux-ci au travers des fonctionnalités offertes par le SOAR. Documenter les analyses et contribuer à la rédaction des rapports d’incident. Escalader au SOC Manager les incidents dépassant son périmètre ou nécessitant une décision. Threat Intelligence & Hunting Contribuer aux activités de threat hunting régulières. Suivre les sources de threat intelligence pertinentes pour le secteur monétique. Identifier les menaces, TTPs et vecteurs d’attaque pertinents pour l’environnement Estreem. Outillage &; intégration Participer à l’intégration des nouvelles sources de logs dans les outils SOC (SIEM/SOAR). Contribuer à l’exploitation quotidienne et au tuning des outils de sécurité (SIEM, EDR, SOAR). Gouvernance & documentation Contribuer à la rédaction et à la mise à jour des procédures et playbooks SOC. Participer aux audits de sécurité internes et externes. Contexte et environnement technique Le Cyber Defense Engineer évolue dans un environnement dual, typique du secteur bancaire et des paiements par carte : Un environnement IT Corporate classique (postes de travail, messagerie et outils collaboratifs en mode SaaS, infrastructure Windows et Linux). Une plateforme de paiement critique, hébergée en mode cloud hybride, reposant sur une architecture de microservices conteneurisés et orchestrés, exposée via des API internes et externes. Le Cyber Defense Engineer supervise et analyse les événements de sécurité des environnements critiques (réseau, systèmes, applications, cloud, IAM et HSM). Profil et compétences requises🎯Votre profil Nous recherchons avant tout un profil ayant une expérience significative au sein d’un SOC, avec une forte expertise en analyse d’incidents, détection des menaces et opérations de cybersécurité. Bac+5 en cybersécurité, informatique, réseaux ou formation équivalente Minimum 7 ans d'expérience sur un poste similaire Français courant (C2), Anglais professionnel (B2-C1) 📌 Compétences clés requises Compétences techniques Connaissance des outils SOC : SIEM, EDR/xDR, SOAR (une première expérience opérationnelle est un plus). Compréhension des logs d’infrastructure (Active Directory, firewall, proxy, switch, virtualisation, OS Linux/Windows). Notions sur les environnements Cloud/SaaS (Microsoft 365, Entra ID, Intune) et PaaS (Kubernetes/OpenShift). Bases en analyse d’incidents et en lecture de logs réseau/système. Connaissance du framework MITRE ATT&CK ; sensibilité aux référentiels PCI-DSS, NIST et ISO 27001 appréciée. Compétences métiers Analyse et qualification d’alertes de sécurité. Investigation sur incidents de sécurité (niveau 2/3). Rédaction de rapports et de documentation technique claire. Contribution à l’amélioration continue des capacités de détection. Soft skills Rigueur et sens de l’analyse. Curiosité technique et capacité d’apprentissage rapide, dans un environnement agile. Autonomie et capacité à travailler en équipe. Bonne communication, y compris avec des interlocuteurs non techniques. Capacité à évoluer dans un contexte mouvant, où les outils et le périmètre se construisent progressivement. 💡 Ce que nous valorisons Un mindset produit : impact, sens utilisateur, qualité durable. Capacité à challenger et à prendre du recul. La curiosité : envie d’apprendre et d’évoluer. Informations complémentaires sur le poste Caractéristiques du poste Localisation : Paris Date d'entrée en poste : Dès que possible Type de contrat : CDI Télétravail : jusqu’à 10 jours par mois, dans la limite de 3 jours maximum par semaine. Statut niveau Cadre Rémunération & Avantages Possibilité de CET Carte SWILE (ticket restaurant) FMD (forfait mobilité douce) Épargne salariale PEE, PERCO, intéressement, abondement Nous nous inscrivons dans une démarche de qualité et recevrons chaque candidat avec bienveillance et respect. Pour rappel, ce poste est ouvert aux personnes en situation de handicap. Enfin, nous attachons une importance particulière à ce que nos futurs collaborateurs et collaboratrices agissent au quotidien avec responsabilité éthique et professionnelle. À tout moment pendant le processus de recrutement, les informations figurant sur votre CV, vos données d’identification et vos antécédents pourront être vérifiés.",
-      "source": "Groupe BPCE · Open Data",
-      "source_url": "https://recrutement.bpce.fr/job/cyber-defense-engineer-h-f",
-      "source_key": "bpce",
-      "collection_method": "open_data",
-      "pathways": [
-        "CMSI"
-      ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
-      "status": "source_present",
-      "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
-      "modified_at": "2026-11-23T09:41:04",
       "salary_min": null,
       "salary_max": null,
       "remote_source": null
@@ -1784,10 +1680,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-23T09:41:02",
       "salary_min": null,
       "salary_max": null,
@@ -1836,10 +1732,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-20T17:33:44",
       "salary_min": null,
       "salary_max": null,
@@ -2000,10 +1896,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-20T16:29:36",
       "salary_min": null,
       "salary_max": null,
@@ -2051,10 +1947,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-20T09:01:18",
       "salary_min": null,
       "salary_max": null,
@@ -2102,10 +1998,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-19T15:10:06",
       "salary_min": null,
       "salary_max": null,
@@ -2246,10 +2142,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-19T14:08:07",
       "salary_min": null,
       "salary_max": null,
@@ -2397,10 +2293,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-19T13:44:47",
       "salary_min": null,
       "salary_max": null,
@@ -2538,10 +2434,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-18T13:12:40",
       "salary_min": null,
       "salary_max": null,
@@ -2670,10 +2566,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-18T13:12:01",
       "salary_min": null,
       "salary_max": null,
@@ -2720,10 +2616,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-18T12:38:49",
       "salary_min": null,
       "salary_max": null,
@@ -2769,10 +2665,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-18T10:10:09",
       "salary_min": null,
       "salary_max": null,
@@ -2822,10 +2718,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-17T12:54:46",
       "salary_min": null,
       "salary_max": null,
@@ -2872,10 +2768,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-16T22:05:00",
       "salary_min": null,
       "salary_max": null,
@@ -2925,10 +2821,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-13T13:18:09",
       "salary_min": null,
       "salary_max": null,
@@ -2975,10 +2871,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-13T12:56:19",
       "salary_min": null,
       "salary_max": null,
@@ -3024,10 +2920,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-12T17:10:07",
       "salary_min": null,
       "salary_max": null,
@@ -3075,10 +2971,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-10T14:10:07",
       "salary_min": null,
       "salary_max": null,
@@ -3128,10 +3024,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-10T11:10:05",
       "salary_min": null,
       "salary_max": null,
@@ -3182,10 +3078,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-09T17:03:38",
       "salary_min": null,
       "salary_max": null,
@@ -3232,10 +3128,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-06T11:10:04",
       "salary_min": null,
       "salary_max": null,
@@ -3283,10 +3179,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-06T08:16:33",
       "salary_min": null,
       "salary_max": null,
@@ -3334,10 +3230,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-06T08:14:59",
       "salary_min": null,
       "salary_max": null,
@@ -3386,10 +3282,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-06T08:13:11",
       "salary_min": null,
       "salary_max": null,
@@ -3438,10 +3334,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-06T08:08:43",
       "salary_min": null,
       "salary_max": null,
@@ -3489,10 +3385,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-05T14:33:56",
       "salary_min": null,
       "salary_max": null,
@@ -3617,10 +3513,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-05T11:26:49",
       "salary_min": null,
       "salary_max": null,
@@ -3667,10 +3563,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-04T12:10:10",
       "salary_min": null,
       "salary_max": null,
@@ -3718,10 +3614,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-02T11:10:06",
       "salary_min": null,
       "salary_max": null,
@@ -3765,10 +3661,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-28T07:10:06",
       "salary_min": null,
       "salary_max": null,
@@ -3816,10 +3712,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-27T16:10:09",
       "salary_min": null,
       "salary_max": null,
@@ -3956,10 +3852,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-27T10:01:45",
       "salary_min": null,
       "salary_max": null,
@@ -4106,10 +4002,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-23T14:42:10",
       "salary_min": null,
       "salary_max": null,
@@ -4246,10 +4142,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-23T14:17:37",
       "salary_min": null,
       "salary_max": null,
@@ -4296,10 +4192,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-22T17:04:24",
       "salary_min": null,
       "salary_max": null,
@@ -4343,10 +4239,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-21T14:10:11",
       "salary_min": null,
       "salary_max": null,
@@ -4505,10 +4401,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-19T15:04:47",
       "salary_min": null,
       "salary_max": null,
@@ -4554,10 +4450,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-19T07:52:09",
       "salary_min": null,
       "salary_max": null,
@@ -4602,10 +4498,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-16T09:54:33",
       "salary_min": null,
       "salary_max": null,
@@ -4650,10 +4546,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-14T15:33:53",
       "salary_min": null,
       "salary_max": null,
@@ -4703,10 +4599,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-14T10:10:05",
       "salary_min": null,
       "salary_max": null,
@@ -4754,10 +4650,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-13T10:10:11",
       "salary_min": null,
       "salary_max": null,
@@ -4803,10 +4699,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-12T15:47:19",
       "salary_min": null,
       "salary_max": null,
@@ -4854,10 +4750,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-09T15:06:14",
       "salary_min": null,
       "salary_max": null,
@@ -4904,10 +4800,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-09T09:10:12",
       "salary_min": null,
       "salary_max": null,
@@ -4956,10 +4852,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-07T15:11:57",
       "salary_min": null,
       "salary_max": null,
@@ -5006,10 +4902,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-06T11:10:10",
       "salary_min": null,
       "salary_max": null,
@@ -5147,10 +5043,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-18T13:37:40",
       "salary_min": null,
       "salary_max": null,
@@ -5194,10 +5090,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-15T13:57:47",
       "salary_min": null,
       "salary_max": null,
@@ -5335,10 +5231,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-14T09:49:10",
       "salary_min": null,
       "salary_max": null,
@@ -5387,10 +5283,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-08T08:01:46",
       "salary_min": null,
       "salary_max": null,
@@ -5436,64 +5332,11 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-08-14T12:10:05",
-      "salary_min": null,
-      "salary_max": null,
-      "remote_source": null
-    },
-    {
-      "id": "BPCE_INFO01879",
-      "title": "Business Analyst Risque IT (F/H)",
-      "company": "BPCE Solutions Informatiques",
-      "family": "Business Analyst",
-      "contract": "CDI",
-      "source_contract": "CDI",
-      "domain": "Business Analyst",
-      "duration": null,
-      "duration_evidence": null,
-      "duration_note": null,
-      "education_level": "> Bac+5",
-      "education_evidence": "> Bac +5",
-      "education_note": "Champ degree de l’export BPCE.",
-      "study_stage": null,
-      "study_stage_evidence": null,
-      "requirements_method": "bpce_structured_and_text",
-      "locations": [
-        {
-          "city": "Paris",
-          "region": "Île-de-France",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Ile de France"
-          }
-        }
-      ],
-      "skills": [
-        "Agile",
-        "Jira",
-        "Recette / tests",
-        "SQL"
-      ],
-      "description": "BPCE Solutions Informatiques, une entreprise dynamique et innovante fait partie du groupe BPCE, 2ème groupe bancaire français. Nos 2600 collaborateurs, présents sur 19 villes en France, imaginent et inventent, des solutions SI pour faciliter la vie des utilisateurs des Caisses d'épargne, des Banques Populaires et de plusieurs autres filiales. Entreprise humaine et engagée, notre politique de Responsabilité sociale de l’entreprise porte des sujets clés comme la mixité, la diversité, le handicap, la qualité de vie au travail et le développement durable. Plus de 80 métiers sont présents au sein de BPCE SI et plus de 50 technologies et langages de développement sont utilisés dans nos solutions bancaires ! Passionné(e) par l'informatique et envie de nouveaux challenges ? Rejoignez nos équipes d'experts et intervenez sur nos projets innovants en utilisant les dernières tendances technologiques (IA générative, Low Code / No Code, Cloud, DevOps). Alors, pour booster votre carrière et profiter de la diversité des terrains de jeux que proposent BPCE Solutions informatiques et le Groupe BPCE, rejoignez-nous ! Poste et missions Le poste est situé à la DSI de la Compagnie Européenne de Garanties et Cautions (CEGC), filiale d’assurance de BPCE, plateforme multi métier de garanties et de cautions pour le groupe BPCE. Au sein de la DSI CEGC, vous interviendrez dans l’équipe en charge du périmètre des applications du Corporate & Digital et plus particulièrement au sein de l’équipe Pluton. Cette équipe est composée d'une business analyst, de 2 développeurs Dotnet et 2 développeurs datastage, d'un scrum master et est en relation avec une PO (product owner) appartenant à la direction métier Risque de la CEGC. Cette équipe a en charge un site Intranet à destination des opérationnels Entreprise de CEGC, de batch, de Webservices communiquant avec les autres applications de CEGC. Elle consolide toutes les informations qui viennent des applications de gestion, des applications de BPCE ou de partenaires externes. Son objectif est d’estimer le risque de travailler avec un client. La donnée étant au cœur de cette application. La DSI CEGC et son métier (principalement des PO) pratique l'agilité à l'échelle (SaFe / Scrum) et nous utilisons la méthode Groupe TEMPO. La mission porte sur le maintien en condition opérationnelle, le suivi de production, l'assistance aux métiers et sur les évolutions des applications. Vos principales activités sont : Assistance et échange avec le métier, dont la PO Analyse des demandes (assistance/anomalies) des utilisateurs Analyse des évolutions métier Pilotage de la formulation des besoins fonctionnels métiers Rédactions des US à destination des développeurs Recette des développements et tests des correctifs Echanges avec les développeurs internes Participation aux différents rituels Faire des requêtes en base Profil et compétences requises De formation supérieure (Bac +5), vous justifiez d'une bonne expérience (minimum 5 ans), en tant que Business Analyste au sein d’un parc applicatif. Expertise technique obligatoire : Expérience dans le mode de fonctionnement du RUN (gestion des incidents et des assistances) Expérience dans le mode de fonctionnement des évolutions / projets (Analyse les demandes des utilisateurs, écriture des spécifications (US), recette …) Très bonne maîtrise de SQL Server: il y a beaucoup de requêtes. Compétence souhaitée : Méthodologie Agile: Scrum / SaFe Outils collaboratifs : Confluence, Jira, Service Snow Anglais souhaité (car nous sommes amenés à travailler avec Porto pour les tests automatisés) Savoir Être : Ecoute et échange utilisateurs, Travail en équipe et esprit d’équipe Autonome Pro-actif Aisance relationnelle et d’écriture Sens du service Informations complémentaires sur le poste Organisation du temps de travail : Poste en forfait jours. Notre processus de recrutement : Notre processus de recrutement se déroule en 3 phases : Un échange téléphonique avec nos équipes RH afin de comprendre votre projet professionnel Un échange en visio ou sur site avec nos équipes RH pour faire plus ample connaissance et présenter nos projets Un échange en visio ou sur site avec le/la futur/e manager et éventuellement votre future équipe Nos avantages ? 🤝BPCE SI, c'est un cadre de travail agréable avec un accompagnement de proximité, des formations, de multiples évolutions possibles au sein du groupe. 🎈 Un package de rémunération attrayant comprenant une part variable sur objectif individuel et une prime d’intéressement. 🚉 80 % de prise en charge des frais de transports en commun ! ☀️ Environ 9 semaines de congés annuels (congés et RTT) 💻 Travail hybride ! 30 jours de télétravail par trimestre et flexibilité des horaires 🤝Une politique familiale, des aides et une flexibilité pour les collaborateurs aidants, les parents et futurs parents. 💡 Accès à un Plan Epargne Entreprise avec abondement ! Et un très bon niveau de protection sociale. 🎳 Un CSE actif ! Des locaux attractifs et des comités d'animations par site Et bien plus encore ! Nous pourrons en discuter en entretien ! A bientôt ! L'équipe RH",
-      "source": "Groupe BPCE · Open Data",
-      "source_url": "https://recrutement.bpce.fr/job/business-analyst-risque-it-f-h",
-      "source_key": "bpce",
-      "collection_method": "open_data",
-      "pathways": [
-        "CMSI",
-        "ID"
-      ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
-      "status": "source_present",
-      "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
-      "modified_at": "2026-07-20T13:22:45",
       "salary_min": null,
       "salary_max": null,
       "remote_source": null
@@ -5542,10 +5385,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-07-20T08:34:35",
       "salary_min": null,
       "salary_max": null,
@@ -5597,10 +5440,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-07-07T13:17:29",
       "salary_min": null,
       "salary_max": null,
@@ -5647,10 +5490,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-07-07T13:17:21",
       "salary_min": null,
       "salary_max": null,
@@ -6091,6 +5934,59 @@
       "remote_source": null
     },
     {
+      "id": "sr-soprasteria1-744000165999949",
+      "title": "Stage - Data Engineer - Services Publics - Nantes",
+      "company": "Sopra Steria",
+      "family": "Data Engineer / Architecture",
+      "domain": "Data Engineer / Architecture",
+      "contract": "Stage",
+      "source_contract": "Intern ; catégorie issue de l’intitulé : Stage",
+      "duration": null,
+      "duration_evidence": null,
+      "duration_note": null,
+      "education_level": "Master 2",
+      "education_evidence": "Master 2",
+      "education_note": "Niveau explicite dans la rubrique Qualifications, sans équivalence déduite.",
+      "study_stage": "Fin d’études",
+      "study_stage_evidence": "Fin d’études",
+      "requirements_method": "public_posting_facts",
+      "locations": [
+        {
+          "city": "Nantes",
+          "region": "Pays de la Loire",
+          "country_code": "FR",
+          "country": "FR",
+          "country_evidence": {
+            "country": "fr"
+          }
+        }
+      ],
+      "skills": [
+        "Python",
+        "Spark",
+        "Git",
+        "Recette / tests"
+      ],
+      "description": "Poste : Stage - Data Engineer - Services Publics - Nantes. Entreprise : Sopra Steria. Localisation : Nantes (FR). Outils et compétences repérés : Python, Spark, Git, Recette / tests. Cette fiche reprend des faits structurés, pas le descriptif intégral. Consulte la fiche du recruteur pour les missions, les exigences et la disponibilité.",
+      "source": "Sopra Steria · SmartRecruiters",
+      "source_key": "sr-soprasteria1",
+      "source_url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165999949-stage-data-engineer-services-publics-nantes",
+      "collection_method": "public_api",
+      "pathways": [
+        "ID"
+      ],
+      "observed_at": "2026-12-08T15:28:28+00:00",
+      "status": "source_present",
+      "status_origin": "public_posting_api",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
+      "modified_at": "2026-12-08T14:52:20.588Z",
+      "published_at": "2026-12-08T14:52:20.588Z",
+      "salary_min": null,
+      "salary_max": null,
+      "remote_source": null,
+      "status_note": "Présente dans l’API publique au moment de la collecte ; disponibilité à confirmer sur la fiche recruteur."
+    },
+    {
       "id": "sr-soprasteria1-744000165715824",
       "title": "Stage : Consultant/e Cybersécurité GRC - Défense & Sécurité - Le Plessis Robinson",
       "company": "Sopra Steria",
@@ -6129,62 +6025,12 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-07T10:16:06.164Z",
       "published_at": "2026-12-07T10:16:06.164Z",
-      "salary_min": null,
-      "salary_max": null,
-      "remote_source": null,
-      "status_note": "Présente dans l’API publique au moment de la collecte ; disponibilité à confirmer sur la fiche recruteur."
-    },
-    {
-      "id": "sr-soprasteria1-744000165688780",
-      "title": "Stage - Consultant(e) Stratégie - Cybersécurité - Île-De-France",
-      "company": "Sopra Steria",
-      "family": "Consultant cybersécurité",
-      "domain": "Consultant cybersécurité",
-      "contract": "Stage",
-      "source_contract": "Full-time ; catégorie issue de l’intitulé : Stage",
-      "duration": "six mois",
-      "duration_evidence": "six mois",
-      "duration_note": "Durée repérée automatiquement ; vérifier les précisions de l’annonce.",
-      "education_level": null,
-      "education_evidence": null,
-      "education_note": null,
-      "study_stage": "Fin d’études",
-      "study_stage_evidence": "Fin d’études",
-      "requirements_method": "public_posting_facts",
-      "locations": [
-        {
-          "city": "Courbevoie",
-          "region": "IDF",
-          "country_code": "FR",
-          "country": "FR",
-          "country_evidence": {
-            "country": "fr"
-          }
-        }
-      ],
-      "skills": [
-        "Cybersécurité"
-      ],
-      "description": "Poste : Stage - Consultant(e) Stratégie - Cybersécurité - Île-De-France. Entreprise : Sopra Steria. Localisation : Courbevoie (FR). Outils et compétences repérés : Cybersécurité. Cette fiche reprend des faits structurés, pas le descriptif intégral. Consulte la fiche du recruteur pour les missions, les exigences et la disponibilité.",
-      "source": "Sopra Steria · SmartRecruiters",
-      "source_key": "sr-soprasteria1",
-      "source_url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165688780-stage-consultant-e-strategie-cybersecurite-ile-de-france",
-      "collection_method": "public_api",
-      "pathways": [
-        "CMSI"
-      ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
-      "status": "source_present",
-      "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
-      "modified_at": "2026-12-07T08:07:40.501Z",
-      "published_at": "2026-12-07T08:07:40.501Z",
       "salary_min": null,
       "salary_max": null,
       "remote_source": null,
@@ -6232,10 +6078,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-03T11:07:31.656Z",
       "published_at": "2026-12-03T11:07:31.656Z",
       "salary_min": null,
@@ -6284,10 +6130,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-01T19:20:29.806Z",
       "published_at": "2026-12-01T19:20:29.806Z",
       "salary_min": null,
@@ -6335,62 +6181,12 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-30T19:26:24.911Z",
       "published_at": "2026-11-30T19:26:24.911Z",
-      "salary_min": null,
-      "salary_max": null,
-      "remote_source": null,
-      "status_note": "Présente dans l’API publique au moment de la collecte ; disponibilité à confirmer sur la fiche recruteur."
-    },
-    {
-      "id": "sr-soprasteria1-744000164261808",
-      "title": "Stage - Ingénieur(e) Cybersécurité Industrielle - Aix-en-Provence",
-      "company": "Sopra Steria",
-      "family": "Consultant cybersécurité",
-      "domain": "Consultant cybersécurité",
-      "contract": "Stage",
-      "source_contract": "Full-time ; catégorie issue de l’intitulé : Stage",
-      "duration": "six mois",
-      "duration_evidence": "six mois",
-      "duration_note": "Durée repérée automatiquement ; vérifier les précisions de l’annonce.",
-      "education_level": null,
-      "education_evidence": null,
-      "education_note": null,
-      "study_stage": "Fin d’études",
-      "study_stage_evidence": "Fin d’études",
-      "requirements_method": "public_posting_facts",
-      "locations": [
-        {
-          "city": "Aix-en-Provence",
-          "region": "Provence-Alpes-Côte d'Azur",
-          "country_code": "FR",
-          "country": "FR",
-          "country_evidence": {
-            "country": "fr"
-          }
-        }
-      ],
-      "skills": [
-        "Cybersécurité"
-      ],
-      "description": "Poste : Stage - Ingénieur(e) Cybersécurité Industrielle - Aix-en-Provence. Entreprise : Sopra Steria. Localisation : Aix-en-Provence (FR). Outils et compétences repérés : Cybersécurité. Cette fiche reprend des faits structurés, pas le descriptif intégral. Consulte la fiche du recruteur pour les missions, les exigences et la disponibilité.",
-      "source": "Sopra Steria · SmartRecruiters",
-      "source_key": "sr-soprasteria1",
-      "source_url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164261808-stage-ingenieur-e-cybersecurite-industrielle-aix-en-provence",
-      "collection_method": "public_api",
-      "pathways": [
-        "CMSI"
-      ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
-      "status": "source_present",
-      "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
-      "modified_at": "2026-11-30T10:01:49.375Z",
-      "published_at": "2026-11-30T10:01:49.375Z",
       "salary_min": null,
       "salary_max": null,
       "remote_source": null,
@@ -6437,10 +6233,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-26T10:59:05.440Z",
       "published_at": "2026-11-26T10:59:05.440Z",
       "salary_min": null,
@@ -6488,10 +6284,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-26T10:25:33.094Z",
       "published_at": "2026-11-26T10:25:33.094Z",
       "salary_min": null,
@@ -6540,10 +6336,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-26T10:07:30.709Z",
       "published_at": "2026-11-26T10:07:30.709Z",
       "salary_min": null,
@@ -6592,10 +6388,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-23T08:41:13.272Z",
       "published_at": "2026-11-23T08:41:13.272Z",
       "salary_min": null,
@@ -6645,10 +6441,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-19T15:13:14.659Z",
       "published_at": "2026-11-19T15:13:14.659Z",
       "salary_min": null,
@@ -6696,10 +6492,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-19T13:46:32.185Z",
       "published_at": "2026-11-19T13:46:32.185Z",
       "salary_min": null,
@@ -6747,10 +6543,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-19T10:55:35.671Z",
       "published_at": "2026-11-19T10:55:35.671Z",
       "salary_min": null,
@@ -6798,10 +6594,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-19T10:33:01.707Z",
       "published_at": "2026-11-19T10:33:01.707Z",
       "salary_min": null,
@@ -6851,10 +6647,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-12T14:39:33.840Z",
       "published_at": "2026-11-12T14:39:33.840Z",
       "salary_min": null,
@@ -6907,10 +6703,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-10T12:45:57.918Z",
       "published_at": "2026-11-10T12:45:57.918Z",
       "salary_min": null,
@@ -6956,10 +6752,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-09T11:15:03.358Z",
       "published_at": "2026-11-09T11:15:03.358Z",
       "salary_min": null,
@@ -7011,10 +6807,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-06T15:10:27.669Z",
       "published_at": "2026-11-06T15:10:27.669Z",
       "salary_min": null,
@@ -7062,10 +6858,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-05T15:19:11.655Z",
       "published_at": "2026-11-05T15:19:11.655Z",
       "salary_min": null,
@@ -7114,10 +6910,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-04T14:03:51.878Z",
       "published_at": "2026-11-04T14:03:51.878Z",
       "salary_min": null,
@@ -7167,10 +6963,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-04T09:04:41.953Z",
       "published_at": "2026-11-04T09:04:41.953Z",
       "salary_min": null,
@@ -7218,10 +7014,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-29T13:48:28.794Z",
       "published_at": "2026-10-29T13:48:28.794Z",
       "salary_min": null,
@@ -7270,10 +7066,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-29T13:45:14.293Z",
       "published_at": "2026-10-29T13:45:14.293Z",
       "salary_min": null,
@@ -7323,10 +7119,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-29T13:44:43.338Z",
       "published_at": "2026-10-29T13:44:43.338Z",
       "salary_min": null,
@@ -7375,10 +7171,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-29T09:21:01.281Z",
       "published_at": "2026-10-29T09:21:01.281Z",
       "salary_min": null,
@@ -7426,10 +7222,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-27T14:18:48.740Z",
       "published_at": "2026-10-27T14:18:48.740Z",
       "salary_min": null,
@@ -7479,10 +7275,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-26T10:17:15.249Z",
       "published_at": "2026-10-26T10:17:15.249Z",
       "salary_min": null,
@@ -7528,10 +7324,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-21T09:09:25.498Z",
       "published_at": "2026-10-21T09:09:25.498Z",
       "salary_min": null,
@@ -7577,10 +7373,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-28T16:55:53.183Z",
       "published_at": "2026-09-28T16:55:53.183Z",
       "salary_min": null,
@@ -7631,10 +7427,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-28T08:33:10.165Z",
       "published_at": "2026-09-28T08:33:10.165Z",
       "salary_min": null,
@@ -7684,10 +7480,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-25T09:18:01.147Z",
       "published_at": "2026-09-25T09:18:01.147Z",
       "salary_min": null,
@@ -7736,10 +7532,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-16T11:06:37.696Z",
       "published_at": "2026-09-16T11:06:37.696Z",
       "salary_min": null,
@@ -7788,10 +7584,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-16T10:58:26.604Z",
       "published_at": "2026-09-16T10:58:26.604Z",
       "salary_min": null,
@@ -7840,10 +7636,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-16T10:57:41.462Z",
       "published_at": "2026-09-16T10:57:41.462Z",
       "salary_min": null,
@@ -7889,10 +7685,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-16T10:29:41.961Z",
       "published_at": "2026-09-16T10:29:41.961Z",
       "salary_min": null,
@@ -7940,10 +7736,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-16T10:06:14.323Z",
       "published_at": "2026-09-16T10:06:14.323Z",
       "salary_min": null,
@@ -7991,10 +7787,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-16T09:45:25.709Z",
       "published_at": "2026-09-16T09:45:25.709Z",
       "salary_min": null,
@@ -8042,10 +7838,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-16T09:36:46.152Z",
       "published_at": "2026-09-16T09:36:46.152Z",
       "salary_min": null,
@@ -8094,10 +7890,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-15T14:14:31.972Z",
       "published_at": "2026-09-15T14:14:31.972Z",
       "salary_min": null,
@@ -8144,12 +7940,60 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-09-14T12:20:58.015Z",
       "published_at": "2026-09-14T12:20:58.015Z",
+      "salary_min": null,
+      "salary_max": null,
+      "remote_source": null,
+      "status_note": "Présente dans l’API publique au moment de la collecte ; disponibilité à confirmer sur la fiche recruteur."
+    },
+    {
+      "id": "sr-boschgroup-744000165975204",
+      "title": "Praktikum in Data Analytics und Automation",
+      "company": "Bosch",
+      "family": "Autres métiers data",
+      "domain": "Autres métiers data",
+      "contract": "Stage",
+      "source_contract": "Full-time ; catégorie issue de l’intitulé : Stage",
+      "duration": null,
+      "duration_evidence": null,
+      "duration_note": null,
+      "education_level": null,
+      "education_evidence": null,
+      "education_note": null,
+      "study_stage": null,
+      "study_stage_evidence": null,
+      "requirements_method": "public_posting_facts",
+      "locations": [
+        {
+          "city": "Wernau (Neckar)",
+          "region": "BW",
+          "country_code": "DE",
+          "country": "DE",
+          "country_evidence": {
+            "country": "de"
+          }
+        }
+      ],
+      "skills": [],
+      "description": "Poste : Praktikum in Data Analytics und Automation. Entreprise : Bosch. Localisation : Wernau (Neckar) (DE). Cette fiche reprend des faits structurés, pas le descriptif intégral. Consulte la fiche du recruteur pour les missions, les exigences et la disponibilité.",
+      "source": "Bosch · SmartRecruiters",
+      "source_key": "sr-boschgroup",
+      "source_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165975204-praktikum-in-data-analytics-und-automation",
+      "collection_method": "public_api",
+      "pathways": [
+        "ID"
+      ],
+      "observed_at": "2026-12-08T15:28:28+00:00",
+      "status": "source_present",
+      "status_origin": "public_posting_api",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
+      "modified_at": "2026-12-08T12:59:25.609Z",
+      "published_at": "2026-12-08T12:59:25.609Z",
       "salary_min": null,
       "salary_max": null,
       "remote_source": null,
@@ -8195,10 +8039,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-07T09:25:04.451Z",
       "published_at": "2026-12-07T09:25:04.451Z",
       "salary_min": null,
@@ -8247,10 +8091,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-04T04:07:58.277Z",
       "published_at": "2026-12-04T04:07:58.277Z",
       "salary_min": null,
@@ -8299,10 +8143,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-03T11:53:32.843Z",
       "published_at": "2026-12-03T11:53:32.843Z",
       "salary_min": null,
@@ -8349,10 +8193,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-03T09:09:49.653Z",
       "published_at": "2026-12-03T09:09:49.653Z",
       "salary_min": null,
@@ -8399,10 +8243,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-02T07:47:56.587Z",
       "published_at": "2026-12-02T07:47:56.587Z",
       "salary_min": null,
@@ -8449,10 +8293,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-02T07:37:16.158Z",
       "published_at": "2026-12-02T07:37:16.158Z",
       "salary_min": null,
@@ -8503,10 +8347,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-12-01T12:13:54.778Z",
       "published_at": "2026-12-01T12:13:54.778Z",
       "salary_min": null,
@@ -8555,10 +8399,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-30T12:41:29.017Z",
       "published_at": "2026-11-30T12:41:29.017Z",
       "salary_min": null,
@@ -8608,10 +8452,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-26T03:03:19.830Z",
       "published_at": "2026-11-26T03:03:19.830Z",
       "salary_min": null,
@@ -8658,10 +8502,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-17T10:03:33.636Z",
       "published_at": "2026-11-17T10:03:33.636Z",
       "salary_min": null,
@@ -8712,10 +8556,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-09T12:13:30.818Z",
       "published_at": "2026-11-09T12:13:30.818Z",
       "salary_min": null,
@@ -8763,10 +8607,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-11-06T13:56:59.298Z",
       "published_at": "2026-11-06T13:56:59.298Z",
       "salary_min": null,
@@ -8814,10 +8658,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-10-09T18:27:01.312Z",
       "published_at": "2026-10-09T18:27:01.312Z",
       "salary_min": null,
@@ -8865,10 +8709,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-07-03T08:44:57.141Z",
       "published_at": "2026-07-03T08:44:57.141Z",
       "salary_min": null,
@@ -8918,10 +8762,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2026-04-09T07:33:15.772Z",
       "published_at": "2026-04-09T07:33:15.772Z",
       "salary_min": null,
@@ -8971,10 +8815,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-07T15:15:37+00:00",
+      "observed_at": "2026-12-08T15:28:28+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-07T15:15:37+00:00",
+      "status_checked_at": "2026-12-08T15:28:28+00:00",
       "modified_at": "2022-11-07T03:46:49.030Z",
       "published_at": "2022-11-07T03:46:49.030Z",
       "salary_min": null,
