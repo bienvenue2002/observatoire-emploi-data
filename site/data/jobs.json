@@ -3,24 +3,24 @@
     "title": "Élan MSI · Débouchés et opportunités",
     "edition": "Master MSI, France et international : BPCE et API publiques, enrichis d’une sélection éditoriale",
     "scope_id": "msi-international",
-    "last_success_at": "2026-12-13T19:02:33+00:00",
-    "observed_at": "2026-12-13T19:02:33+00:00",
+    "last_success_at": "2026-12-14T20:49:15+00:00",
+    "observed_at": "2026-12-14T20:49:15+00:00",
     "source_url": "https://www.data.gouv.fr/datasets/groupe-bpce-offres-emploi-publiques",
     "api_url": "https://bpce.opendatasoft.com/api/explore/v2.1/catalog/datasets/groupe-bpce-offres-emploi/exports/json",
     "license": "BPCE : Licence Ouverte 2.0 ; autres plateformes : liens factuels et synthèses originales, pas de licence ouverte présumée",
     "license_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
-    "raw_rows": 1837,
-    "france_rows": 1744,
-    "matched_location_rows": 205,
-    "unique_offers": 138,
-    "bpce_unique_offers": 74,
+    "raw_rows": 1858,
+    "france_rows": 1767,
+    "matched_location_rows": 197,
+    "unique_offers": 141,
+    "bpce_unique_offers": 75,
     "editorial_offers": 8,
     "additional_sources": [
       {
         "key": "sr-soprasteria1",
         "name": "Sopra Steria",
-        "offers": 39,
-        "observed_at": "2026-12-13T19:02:33+00:00",
+        "offers": 40,
+        "observed_at": "2026-12-14T20:49:15+00:00",
         "bounded_selection": true,
         "truncated": false,
         "max_pages_per_query": 12,
@@ -30,8 +30,8 @@
       {
         "key": "sr-boschgroup",
         "name": "Bosch",
-        "offers": 17,
-        "observed_at": "2026-12-13T19:02:33+00:00",
+        "offers": 18,
+        "observed_at": "2026-12-14T20:49:15+00:00",
         "bounded_selection": true,
         "truncated": true,
         "max_pages_per_query": 12,
@@ -39,29 +39,29 @@
         "url": "https://jobs.smartrecruiters.com/?company=BoschGroup"
       }
     ],
-    "public_api_offers": 56,
+    "public_api_offers": 58,
     "sources": {
-      "Groupe BPCE · Open Data": 74,
+      "Groupe BPCE · Open Data": 75,
       "Deloitte · via Welcome to the Jungle": 2,
       "Capgemini · site carrières": 2,
       "Welcome to the Jungle": 2,
       "JobTeaser · annonces publiques": 2,
-      "Sopra Steria · SmartRecruiters": 39,
-      "Bosch · SmartRecruiters": 17
+      "Sopra Steria · SmartRecruiters": 40,
+      "Bosch · SmartRecruiters": 18
     },
     "competency_statistics": "Descriptions intégrales BPCE uniquement ; les fiches éditoriales sont exclues du dénominateur.",
     "salary_available": 0,
     "scope": "Offres liées aux métiers du Master MSI, France et international. Export BPCE, sélections bornées d’API publiques et fiches éditoriales. Corpus partiel, non représentatif. Rattachement pédagogique indicatif, sans garantie d’éligibilité ni d’ouverture actuelle.",
     "deduplication": "Une annonce par référence source ; les villes multiples sont regroupées.",
     "families": {
-      "Business Analyst": 31,
+      "Autres métiers data": 17,
+      "Data Analyst": 9,
+      "Business Analyst": 32,
       "Data Scientist": 11,
-      "Chef de projet SI": 17,
+      "Chef de projet SI": 15,
       "Product Owner": 3,
       "Consultant cybersécurité": 10,
-      "Data Engineer / Architecture": 14,
-      "Autres métiers data": 15,
-      "Data Analyst": 8,
+      "Data Engineer / Architecture": 15,
       "Conseil & transformation SI": 19,
       "Scrum Master": 1,
       "Gouvernance et qualité des données": 1,
@@ -71,14 +71,14 @@
     },
     "pipeline_version": "4.0.0",
     "domains": {
-      "Business Analyst": 31,
+      "Autres métiers data": 17,
+      "Data Analyst": 9,
+      "Business Analyst": 32,
       "Data Scientist": 11,
-      "Chef de projet SI": 17,
+      "Chef de projet SI": 15,
       "Product Owner": 3,
       "Consultant cybersécurité": 10,
-      "Data Engineer / Architecture": 14,
-      "Autres métiers data": 15,
-      "Data Analyst": 8,
+      "Data Engineer / Architecture": 15,
       "Conseil & transformation SI": 19,
       "Scrum Master": 1,
       "Gouvernance et qualité des données": 1,
@@ -118,13 +118,257 @@
       "US",
       "VN"
     ],
-    "international_offers": 20,
-    "student_offers": 84,
+    "international_offers": 21,
+    "student_offers": 86,
     "archived_offers": 2,
-    "non_archived_offers": 136,
-    "bpce_share_percent": 53.6
+    "non_archived_offers": 139,
+    "bpce_share_percent": 53.2
   },
   "jobs": [
+    {
+      "id": "21863",
+      "title": "Responsable du Référentiel Tiers et Data Manager (H/F) (F/H)",
+      "company": "Natixis CIB France",
+      "family": "Autres métiers data",
+      "contract": "CDI",
+      "source_contract": "CDI",
+      "domain": "Autres métiers data",
+      "duration": null,
+      "duration_evidence": null,
+      "duration_note": null,
+      "education_level": null,
+      "education_evidence": null,
+      "education_note": null,
+      "study_stage": null,
+      "study_stage_evidence": null,
+      "requirements_method": "bpce_structured_and_text",
+      "locations": [
+        {
+          "city": "Paris",
+          "region": "Île-de-France",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Ile de France"
+          }
+        }
+      ],
+      "skills": [
+        "Agile"
+      ],
+      "description": "Description de l’entreprise Institution financière internationale de premier plan, Natixis Corporate & Investment Banking met à disposition des entreprises, institutions financières, fonds d’investissement, agences souverains et supranationaux une palette de services en conseil, investment banking, financements, banque commerciale et sur les marchés de capitaux. Ses équipes d’experts, présentes dans environ 30 pays, conseillent les clients sur leur développement stratégique en les accompagnant dans le développement et la transformation de leurs activités tout en maximisant leur impact positif. Natixis CIB s’engage sur un alignement de son portefeuille de financements sur une trajectoire de neutralité carbone d’ici 2050 tout en aidant ses clients à réduire l’impact environnemental de leur activité. Natixis CIB fait partie du Groupe BPCE, deuxième groupe bancaire en France à travers les réseaux Banque Populaire et Caisse d’Epargne. Elle bénéficie de la puissance financière et des solides notations du Groupe (Standard & Poor's : A+, Moody's : A2, Fitch Ratings: A+, R&I : A+). Poste et missions Au sein du Chief Operating Office (COO) de Natixis CIB, vous intégrez le pôle Client Support Group (CSG). Dans un environnement international, vous pilotez stratégiquement et opérationnellement Tethys, le référentiel unique et critique des données tiers (entités légales, SPVs, fonds, etc.), utilisé par l’ensemble des métiers de Natixis CIB (Front et fonctions support) ainsi que par les entités du Groupe BPCE (BPCE Factor, BPCE Lease, NWM, etc.). Au quotidien, vous avez pour missions de : Piloter la stratégie et l’évolution de Tethys : Définir la feuille de route de l’outil en conciliant les besoins métiers et les contraintes IT.Construire et piloter le portefeuille de projets avec le Product Owner, en veillant au respect des jalons et des engagements de service.Gérer le budget, suivre les indicateurs de performance (KPI) et la refacturation, et accompagner la croissance des volumes d’activité.Développer l’automatisation des processus et réduire les traitements manuels. Garantir la gouvernance, la qualité des données et la maîtrise des risques : Veiller à la fiabilité et à la conformité des données, dans le respect du Data Management Framework de Natixis.Superviser le dispositif de contrôle, le suivi des audits et la mise en œuvre des plans de remédiation.Assurer la continuité de service et coordonner les échanges avec les métiers, la DSI, les équipes Data, les opérations et la conformité. Représenter l’activité et animer les instances de gouvernance : Fédérer les Business Lines de Natixis CIB, les fonctions support et les entités du Groupe BPCE autour des enjeux liés à Tethys.Piloter la relation avec les clients internes, présider les comités stratégiques et rendre compte de l’activité à la Direction. Manager les équipes et accompagner le changement : Encadrer directement l’équipe de Paris (recrutement, évaluation et développement des compétences) et coordonner fonctionnellement l’équipe de Porto.Développer une culture d’amélioration continue et accompagner les transformations technologiques et réglementaires. Vous encadrez une équipe d’experts basée à Paris et coordonnez fonctionnellement les équipes de Porto. En tant que responsable du référentiel Tethys, vous en définissez la vision, pilotez sa performance opérationnelle et en assurez la gouvernance. Vous veillez à sa robustesse, à son évolutivité et à l’intégrité des données qu’il contient. Vous travaillez dans un environnement international, au sein d’une communauté d’experts qui place l’excellence, l’impact et l’action collective au cœur de tout ce qu’elle entreprend. #TransformativeFinance Ce poste est basé à Charenton le Pont avec la possibilité de télétravailler. Nous sommes fiers d’être certifié Great Place to Work® 2026 ! Nous plaçons nos collaborateurs au centre de nos attentions. Des dispositifs de mobilité interne, développement de carrière et de formation vous permettent de grandir et de vous épanouir tout au long de votre parcours. Vous évoluez dans un environnement de travail hybride, inclusif et favorisant le collaboratif. A propos du processus de recrutement Vous serez contacté par l’un de nos recruteurs avant de rencontrer nos experts métier (manager, membre de l’équipe ou de la filière métier). Profil et compétences requises Diplômé d’une formation supérieure, vous justifiez d’au moins 10 ans d’expérience dans la gestion de projets transverses et complexes, la conduite de transformations et la gestion des données. Votre parcours en environnement bancaire vous a permis d’acquérir une bonne compréhension des activités de CIB et des enjeux liés au KYC. Vous maîtrisez : • Le pilotage des outils : définition des feuilles de route, arbitrage entre les besoins métiers et IT, gestion budgétaire, suivi des KPI et continuité de service ; • La gouvernance des données ; • La gestion des risques opérationnels et le suivi des audits ; • La gestion de projets complexes et les approches Agile et Lean Management. Vous avez un excellent relationnel et une très bonne capacité d’écoute. Vous êtes : • Bon communicant et faites preuve de leadership pour embarquer les équipes ; • Capable d’évoluer dans un écosystème dynamique et exigeant. Vous maîtrisez l’anglais avec un niveau C1 minimum.",
+      "source": "Groupe BPCE · Open Data",
+      "source_url": "https://recrutement.bpce.fr/job/responsable-du-referentiel-tiers-et-data-manager-h-f-f-h",
+      "source_key": "bpce",
+      "collection_method": "open_data",
+      "pathways": [
+        "ID"
+      ],
+      "observed_at": "2026-12-14T20:49:15+00:00",
+      "status": "source_present",
+      "status_origin": "bpce_export",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
+      "modified_at": "2026-12-14T15:10:05",
+      "salary_min": null,
+      "salary_max": null,
+      "remote_source": null
+    },
+    {
+      "id": "CERA05763",
+      "title": "Analyste contrôle de gestion - data analyst (F/H)",
+      "company": "Caisse d'Epargne Rhône Alpes",
+      "family": "Data Analyst",
+      "contract": "CDI",
+      "source_contract": "CDI",
+      "domain": "Data Analyst",
+      "duration": null,
+      "duration_evidence": null,
+      "duration_note": null,
+      "education_level": "Bac+5",
+      "education_evidence": "Bac +5",
+      "education_note": "Champ degree de l’export BPCE.",
+      "study_stage": null,
+      "study_stage_evidence": null,
+      "requirements_method": "bpce_structured_and_text",
+      "locations": [
+        {
+          "city": "Lyon",
+          "region": "Auvergne-Rhône-Alpes",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "AUVERGNE-RHÔNE-ALPES"
+          }
+        }
+      ],
+      "skills": [
+        "Excel",
+        "Power BI",
+        "SQL"
+      ],
+      "description": "Banque régionale et coopérative, la Caisse d’Epargne Rhône Alpes est un acteur économique incontournable de la région. Elle accompagne l’ensemble de ses clients et contribue au développement durable de son territoire. Son engagement social et solidaire se traduit concrètement à travers des actions fortes en faveur de l’égalité des chances, de l’inclusion et de la diversité. Dans une démarche d’amélioration continue de l’expérience collaborateur, la Caisse d’Epargne Rhône Alpes obtient, dès sa première participation, la certification Great Place To Work®, référence mondiale en matière de qualité de vie au travail. Cette distinction vient reconnaître l’engagement collectif des équipes ainsi que les actions menées pour favoriser un environnement de travail positif, au service de la performance. Poste et missions Le Département du Pilotage Commercial des marchés de la banque de détail (BDD) de la Direction Pilotage commercial et contrôle de gestion recherche un analyste contrôle de gestion / data analyst (F/H). Ce poste requiert à la fois de solides compétences d’analyse propres au contrôle de gestion et la maitrise de l’analyse des données. Vous intégrerez une équipe de 6 personnes aux profils hybrides — finance et data — et contribuerez à la conception et à l’animation d’outils grâce à l’exploitation de la donnée. L’équipe conçoit des reportings, des analyses et des documents de synthèse qui permettent aux différentes directions commerciales de piloter leur activité. Vos missions principales sont les suivantes : Animer et coordonner la mise en place des outils nécessaires à la mesure de la performance commerciale de la banque de détail de la Caisse d’Epargne Rhône Alpes, Concevoir et produire des tableaux de bord de pilotage stratégique et opérationnel, en interne ou à destination du Groupe BPCE, Produire des états d’analyse de la rentabilité (marge, tarification) de l’activité commerciale, Mettre en place les contrôles nécessaires pour garantir la fiabilité et la cohérence des données diffusées, Contrôler le système d’information et contribuer à son enrichissement, à sa fiabilité et à son évolution Réaliser des études à la demande ou en étant force de proposition Adopter une posture de business partner auprès de nos clients internes. Profil et compétences requises De formation Bac + 5 en contrôle de gestion, finance ou MIAGE, ou de niveau équivalent, vous disposez idéalement d’une première expérience en contrôle de gestion ou en data analyse. La maîtrise des outils informatiques — notamment d’Excel à un niveau expert — et une forte appétence pour le traitement des données constituent des facteurs clés de réussite. Au cours de votre formation ou de vos expériences, vous avez acquis des compétences en exploitation, visualisation et analyse de données. Vous connaissez ou maîtrisez certains des outils suivants : SQL, Power BI, DAX et Alteryx. Votre curiosité, votre rigueur, votre implication et vos aptitudes au travail en équipe seront vos meilleurs atouts pour réussir. Informations complémentaires sur le poste Poste basé à Lyon et à pourvoir en CDI.",
+      "source": "Groupe BPCE · Open Data",
+      "source_url": "https://recrutement.bpce.fr/job/analyste-controle-de-gestion-data-analyst-f-h",
+      "source_key": "bpce",
+      "collection_method": "open_data",
+      "pathways": [
+        "ID"
+      ],
+      "observed_at": "2026-12-14T20:49:15+00:00",
+      "status": "source_present",
+      "status_origin": "bpce_export",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
+      "modified_at": "2026-12-14T13:52:20",
+      "salary_min": null,
+      "salary_max": null,
+      "remote_source": null
+    },
+    {
+      "id": "BPCE_INFO00795",
+      "title": "Business Analyst Technique - DSI LEASE - F/H",
+      "company": "BPCE Solutions Informatiques",
+      "family": "Business Analyst",
+      "contract": "CDI",
+      "source_contract": "CDI",
+      "domain": "Business Analyst",
+      "duration": null,
+      "duration_evidence": null,
+      "duration_note": null,
+      "education_level": "Bac+5",
+      "education_evidence": "Bac +5",
+      "education_note": "Champ degree de l’export BPCE.",
+      "study_stage": null,
+      "study_stage_evidence": null,
+      "requirements_method": "bpce_structured_and_text",
+      "locations": [
+        {
+          "city": "Saint-Estève",
+          "region": "Occitanie",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Occitanie"
+          }
+        },
+        {
+          "city": "BALMA",
+          "region": "Occitanie",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Occitanie"
+          }
+        },
+        {
+          "city": "Paris",
+          "region": "Île-de-France",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Ile de France"
+          }
+        },
+        {
+          "city": "Bruges",
+          "region": "Nouvelle-Aquitaine",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Nouvelle-Aquitaine"
+          }
+        },
+        {
+          "city": "Bois-Guillaume",
+          "region": "Normandie",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Normandie"
+          }
+        },
+        {
+          "city": "Saint-Herblain",
+          "region": "Pays de la Loire",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Pays de la Loire"
+          }
+        },
+        {
+          "city": "Villeneuve-d'Ascq",
+          "region": "Hauts-de-France",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Hauts-de-France"
+          }
+        },
+        {
+          "city": "Montigny-le-Bretonneux",
+          "region": "Île-de-France",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Ile de France"
+          }
+        },
+        {
+          "city": "Dijon",
+          "region": "Bourgogne-Franche-Comté",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Bourgogne-Franche-Comté"
+          }
+        },
+        {
+          "city": "Charenton-le-Pont",
+          "region": "Île-de-France",
+          "country_code": "FR",
+          "country": "France",
+          "country_evidence": {
+            "country": "France",
+            "state": "Ile de France"
+          }
+        }
+      ],
+      "skills": [
+        "Agile",
+        "Jira",
+        "Power BI",
+        "Recette / tests",
+        "SQL"
+      ],
+      "description": "BPCE Solutions Informatiques, une entreprise dynamique et innovante fait partie du groupe BPCE, 2ème groupe bancaire français. Nos 2600 collaborateurs, présents sur 19 villes en France, imaginent et inventent, des solutions SI pour faciliter la vie des utilisateurs des Caisses d'épargne, des Banques Populaires et de plusieurs autres filiales. Entreprise humaine et engagée, notre politique de Responsabilité sociale de l’entreprise porte des sujets clés comme la mixité, la diversité, le handicap, la qualité de vie au travail et le développement durable. Plus de 80 métiers sont présents au sein de BPCE SI et plus de 50 technologies et langages de développement sont utilisés dans nos solutions bancaires ! Passionné(e) par l'informatique et envie de nouveaux challenges ? Rejoignez nos équipes d'experts et intervenez sur nos projets innovants en utilisant les dernières tendances technologiques (IA générative, Cloud, DevOps). Alors, pour booster votre carrière et profiter de la diversité des terrains de jeux que proposent BPCE Solutions informatiques et le Groupe BPCE, rejoignez-nous ! Poste et missions BPCE Lease est une entreprise du Groupe BPCE spécialisée dans le financement locatif. Acteur clé du crédit-bail en France, BPCE Lease accompagne les entreprises et les professionnels dans tous leurs projets d’investissements locatifs mobiliers et immobiliers. Elle développe et distribue un ensemble de solutions intégrées : crédit-bail mobilier et immobilier, LLD, financement des énergies renouvelables, location informatique et leasing nautique. BPCE Lease s’adresse aux grandes entreprises, PME, institutionnels, acteurs de l’économie sociale, professionnels et particuliers La DSI Lease est organisée en Squads Agile, couvrant des périmètres applicatifs tous domaines métier confondus. Au sein de l’équipe Produit « Expérience Utilisateurs – Data, Finance et Risques » de la DSI Lease en charge de l’analyse, du suivi et des développements techniques liés aux flux, applications de la squad et de la Plateforme Data du métier du Leasing, vous intervenez en tant que Business Analyst Technique. L’équipe Produit fonctionne en grande proximité des squads DSI et est pleinement intégrée au train agile mis en place sur le périmètre LEASE (agilité à l’échelle inspirée du modèle Safe). Dans ce cadre, vous prenez en charge l’analyse et le développement techniques en coordination avec les squads DSI et métiers de BPCE Lease. A ce titre, vous êtes : En charge de recueillir les besoins DSI et des métiers de BPCE Lease, De produire l’analyse des demandes et de définir les travaux à réaliser, De rédiger les spécifications techniques, D’assurer les développements nécessaires ou de les mettre dans le backlog de l’équipe en charge des développements (Natixis Porto), De réaliser les tests techniques, De suivre les recettes métiers en Qualification pour une mise en Production. Vos principales missions sont de : Prendre en charge l’analyse des besoins des squads DSI Lease et du métier de BPCE Lease : Accompagner les squads DSI Lease dans les phases de maturation des besoins : Analyse, formalisation du besoin Définir les solutions techniques et rédiger les spécifications techniques Créer et suivre les JIRAs (Mode agile) des sprints de développements définis en PI Planning, Participer aux rituels du train agile en remontant l’avancement des travaux et les éventuelles alertes, appliquer les bonnes pratiques (JIRA, Confluence …). Réaliser les spécifications techniques répondant aux besoins identifiés : Réaliser la rédaction des spécifications techniques en correspondance des demandes métiers ou projets, S’assurer de respecter la conformité des règles de développement, Elaborer les jeux d’essais pour les tests techniques, Réaliser aux tests techniques (Conformité, Performance, …), Rédiger les DMOTs pour la mise en place des chaînes de traitements automatisés, Formaliser les PV technique (Base Recette) et de Qualification. Réalisation de développements techniques pour des évolutions simples et ponctuelles. Suivre les tests fonctionnels métiers. Suivre l’avancement des tests métiers ou projets : S’assurer du traitement des anomalies, Préparer la mise en production et la mise en service. Suivi du RUN et contribuer aux demandes liées aux projets de la DSI Lease : Suivre les chaines de traitements pour assurer une continuité de service, Analyser et traiter les incidents techniques (maintenance), Effectuer le suivi des flux à destination du Groupe, Coordonner et assurer la communication. Profil et compétences requisesDe formation supérieure minimum BAC + 5 en informatique, vous justifiez d'au moins 2 ans d'expérience professionnelle (hors stage / alternance) sur un poste similaire et avez : Une expérience significative en développement SQL, Une expérience technique d’alimentation d’une plateforme Data, BI et DWH, Une expérience opérationnelle de fonctionnement en mode agile, De bonnes connaissances et compréhension des métiers de la Banque. La connaissance du Leasing est un plus. Compétences techniques : Confluence, Jira Outils techniques/programmations : SQL, JAVA, PL/SQL, Shell, Power Shell… Connaissance des outils DATA et BI : Hadoop, Power BI,… Bases de données relationnelles (Oracle, …) Connaissance d’UNIX et Linux Connaissance de l’outil Control’M Compétences méthodologiques : Aptitude à respecter les contraintes, jalons et en particulier les délais, Aptitude à gérer les priorités et être autonome, Forte capacité d’analyse des besoins demandés par le métier. Compétences relationnelles : Bon relationnel et bonne communication écrite et orale, Ecoute, Capacité d'analyse, Esprit de synthèse, Force de proposition, Capacité à travailler en équipe, Autonomie, Capacité d'organisation, Sens du service, Capacité d'adaptation. Informations complémentaires sur le posteNotre processus de recrutement Notre processus de recrutement se déroule en 3 phases : Un échange téléphonique avec nos équipes RH afin de comprendre votre projet professionnel Un échange en visio ou sur site avec nos équipes RH pour faire plus ample connaissance et présenter nos projets Un échange en visio ou sur site avec le/la futur/e manager et éventuellement votre future équipe Nos avantages ? 🤝BPCE SI, c'est un cadre de travail agréable avec un accompagnement de proximité, des formations, de multiples évolutions possibles au sein du groupe. 🎈 Un package de rémunération attrayant comprenant une part variable sur objectif individuel et une prime d’intéressement. 🚉 70 % de prise en charge des frais de transports en commun ! ☀️ Environ 9 semaines de congés annuels (congés et RTT) 💻 Télétravail hybride ! 30 jours de télétravail par trimestre et flexibilité des horaires 🤝Une politique familiale, des aides et une flexibilité pour les collaborateurs aidants, les parents et futurs parents. 💡 Accès à un Plan Epargne Entreprise avec abondement ! Et un très bon niveau de protection sociale. 🎳 Un CSE actif ! Des locaux attractifs et des comités d'animations par site Et bien plus encore ! Nous pourrons en discuter en entretien ! A bientôt ! L'équipe RH",
+      "source": "Groupe BPCE · Open Data",
+      "source_url": "https://recrutement.bpce.fr/job/business-analyst-technique-dsi-lease-f-h",
+      "source_key": "bpce",
+      "collection_method": "open_data",
+      "pathways": [
+        "CMSI",
+        "ID"
+      ],
+      "observed_at": "2026-12-14T20:49:15+00:00",
+      "status": "source_present",
+      "status_origin": "bpce_export",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
+      "modified_at": "2026-12-14T10:34:08",
+      "salary_min": null,
+      "salary_max": null,
+      "remote_source": null
+    },
     {
       "id": "BPCE_PAY00277",
       "title": "Business analyst iBOX (F/H)",
@@ -166,10 +410,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-11T16:55:42",
       "salary_min": null,
       "salary_max": null,
@@ -216,10 +460,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-10T15:10:08",
       "salary_min": null,
       "salary_max": null,
@@ -266,10 +510,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-10T12:37:14",
       "salary_min": null,
       "salary_max": null,
@@ -316,10 +560,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-09T14:27:30",
       "salary_min": null,
       "salary_max": null,
@@ -369,10 +613,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-08T17:24:24",
       "salary_min": null,
       "salary_max": null,
@@ -531,10 +775,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-08T15:00:01",
       "salary_min": null,
       "salary_max": null,
@@ -584,10 +828,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-08T08:45:37",
       "salary_min": null,
       "salary_max": null,
@@ -633,10 +877,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-07T14:08:59",
       "salary_min": null,
       "salary_max": null,
@@ -684,10 +928,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-07T14:07:13",
       "salary_min": null,
       "salary_max": null,
@@ -735,10 +979,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-05T14:39:04",
       "salary_min": null,
       "salary_max": null,
@@ -789,10 +1033,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-03T15:24:13",
       "salary_min": null,
       "salary_max": null,
@@ -841,10 +1085,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-03T11:01:24",
       "salary_min": null,
       "salary_max": null,
@@ -961,10 +1205,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-02T17:26:02",
       "salary_min": null,
       "salary_max": null,
@@ -1131,10 +1375,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-02T16:00:43",
       "salary_min": null,
       "salary_max": null,
@@ -1180,10 +1424,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-02T13:16:00",
       "salary_min": null,
       "salary_max": null,
@@ -1232,10 +1476,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-30T15:18:01",
       "salary_min": null,
       "salary_max": null,
@@ -1284,10 +1528,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-27T13:55:43",
       "salary_min": null,
       "salary_max": null,
@@ -1338,10 +1582,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-26T16:12:33",
       "salary_min": null,
       "salary_max": null,
@@ -1391,10 +1635,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-26T12:57:28",
       "salary_min": null,
       "salary_max": null,
@@ -1443,10 +1687,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-25T14:44:29",
       "salary_min": null,
       "salary_max": null,
@@ -1495,10 +1739,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-25T14:36:51",
       "salary_min": null,
       "salary_max": null,
@@ -1542,10 +1786,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-25T11:10:13",
       "salary_min": null,
       "salary_max": null,
@@ -1694,10 +1938,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-24T17:39:24",
       "salary_min": null,
       "salary_max": null,
@@ -1745,10 +1989,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-24T16:50:28",
       "salary_min": null,
       "salary_max": null,
@@ -1793,10 +2037,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-24T11:08:52",
       "salary_min": null,
       "salary_max": null,
@@ -1845,10 +2089,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-24T09:07:59",
       "salary_min": null,
       "salary_max": null,
@@ -1896,10 +2140,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-23T15:29:46",
       "salary_min": null,
       "salary_max": null,
@@ -1947,10 +2191,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-23T09:41:02",
       "salary_min": null,
       "salary_max": null,
@@ -1999,10 +2243,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-20T17:33:44",
       "salary_min": null,
       "salary_max": null,
@@ -2163,10 +2407,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-20T16:29:36",
       "salary_min": null,
       "salary_max": null,
@@ -2214,10 +2458,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-20T09:01:18",
       "salary_min": null,
       "salary_max": null,
@@ -2265,155 +2509,11 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-19T15:10:06",
-      "salary_min": null,
-      "salary_max": null,
-      "remote_source": null
-    },
-    {
-      "id": "BPCE_INFO00795",
-      "title": "Business Analyst Technique - DSI LEASE - F/H",
-      "company": "BPCE Solutions Informatiques",
-      "family": "Business Analyst",
-      "contract": "CDI",
-      "source_contract": "CDI",
-      "domain": "Business Analyst",
-      "duration": null,
-      "duration_evidence": null,
-      "duration_note": null,
-      "education_level": "Bac+5",
-      "education_evidence": "Bac +5",
-      "education_note": "Champ degree de l’export BPCE.",
-      "study_stage": null,
-      "study_stage_evidence": null,
-      "requirements_method": "bpce_structured_and_text",
-      "locations": [
-        {
-          "city": "Paris",
-          "region": "Île-de-France",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Ile de France"
-          }
-        },
-        {
-          "city": "Saint-Estève",
-          "region": "Occitanie",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Occitanie"
-          }
-        },
-        {
-          "city": "Montigny-le-Bretonneux",
-          "region": "Île-de-France",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Ile de France"
-          }
-        },
-        {
-          "city": "Bruges",
-          "region": "Nouvelle-Aquitaine",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Nouvelle-Aquitaine"
-          }
-        },
-        {
-          "city": "Bois-Guillaume",
-          "region": "Normandie",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Normandie"
-          }
-        },
-        {
-          "city": "Charenton-le-Pont",
-          "region": "Île-de-France",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Ile de France"
-          }
-        },
-        {
-          "city": "Villeneuve-d'Ascq",
-          "region": "Hauts-de-France",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Hauts-de-France"
-          }
-        },
-        {
-          "city": "Dijon",
-          "region": "Bourgogne-Franche-Comté",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Bourgogne-Franche-Comté"
-          }
-        },
-        {
-          "city": "Saint-Herblain",
-          "region": "Pays de la Loire",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Pays de la Loire"
-          }
-        },
-        {
-          "city": "BALMA",
-          "region": "Occitanie",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Occitanie"
-          }
-        }
-      ],
-      "skills": [
-        "Agile",
-        "Jira",
-        "Power BI",
-        "Recette / tests",
-        "SQL"
-      ],
-      "description": "BPCE Solutions Informatiques, une entreprise dynamique et innovante fait partie du groupe BPCE, 2ème groupe bancaire français. Nos 2600 collaborateurs, présents sur 19 villes en France, imaginent et inventent, des solutions SI pour faciliter la vie des utilisateurs des Caisses d'épargne, des Banques Populaires et de plusieurs autres filiales. Entreprise humaine et engagée, notre politique de Responsabilité sociale de l’entreprise porte des sujets clés comme la mixité, la diversité, le handicap, la qualité de vie au travail et le développement durable. Plus de 80 métiers sont présents au sein de BPCE SI et plus de 50 technologies et langages de développement sont utilisés dans nos solutions bancaires ! Passionné(e) par l'informatique et envie de nouveaux challenges ? Rejoignez nos équipes d'experts et intervenez sur nos projets innovants en utilisant les dernières tendances technologiques (IA générative, Cloud, DevOps). Alors, pour booster votre carrière et profiter de la diversité des terrains de jeux que proposent BPCE Solutions informatiques et le Groupe BPCE, rejoignez-nous ! Poste et missions BPCE Lease est une entreprise du Groupe BPCE spécialisée dans le financement locatif. Acteur clé du crédit-bail en France, BPCE Lease accompagne les entreprises et les professionnels dans tous leurs projets d’investissements locatifs mobiliers et immobiliers. Elle développe et distribue un ensemble de solutions intégrées : crédit-bail mobilier et immobilier, LLD, financement des énergies renouvelables, location informatique et leasing nautique. BPCE Lease s’adresse aux grandes entreprises, PME, institutionnels, acteurs de l’économie sociale, professionnels et particuliers La DSI Lease est organisée en Squads Agile, couvrant des périmètres applicatifs tous domaines métier confondus. Au sein de l’équipe Produit « Expérience Utilisateurs – Data, Finance et Risques » de la DSI Lease en charge de l’analyse, du suivi et des développements techniques liés aux flux, applications de la squad et de la Plateforme Data du métier du Leasing, vous intervenez en tant qu'Ingénieur Technique. L’équipe Produit fonctionne en grande proximité des squads DSI et est pleinement intégrée au train agile mis en place sur le périmètre LEASE (agilité à l’échelle inspirée du modèle Safe). Dans ce cadre, vous prenez en charge l’analyse et le développement techniques en coordination avec les squads DSI et métiers de BPCE Lease. A ce titre, vous êtes : En charge de recueillir les besoins DSI et des métiers de BPCE Lease, De produire l’analyse des demandes et de définir les travaux à réaliser, De rédiger les spécifications techniques, D’assurer les développements nécessaires ou de les mettre dans le backlog de l’équipe en charge des développements (Natixis Porto), De réaliser les tests techniques, De suivre les recettes métiers en Qualification pour une mise en Production. Vos principales missions sont de : Prendre en charge l’analyse des besoins des squads DSI Lease et du métier de BPCE Lease : Accompagner les squads DSI Lease dans les phases de maturation des besoins : Analyse, formalisation du besoin Définir les solutions techniques et rédiger les spécifications techniques Créer et suivre les JIRAs (Mode agile) des sprints de développements définis en PI Planning, Participer aux rituels du train agile en remontant l’avancement des travaux et les éventuelles alertes, appliquer les bonnes pratiques (JIRA, Confluence …). Réaliser les spécifications techniques répondant aux besoins identifiés : Réaliser la rédaction des spécifications techniques en correspondance des demandes métiers ou projets, S’assurer de respecter la conformité des règles de développement, Elaborer les jeux d’essais pour les tests techniques, Réaliser aux tests techniques (Conformité, Performance, …), Rédiger les DMOTs pour la mise en place des chaînes de traitements automatisés, Formaliser les PV technique (Base Recette) et de Qualification. Réalisation de développements techniques pour des évolutions simples et ponctuelles. Suivre les tests fonctionnels métiers. Suivre l’avancement des tests métiers ou projets : S’assurer du traitement des anomalies, Préparer la mise en production et la mise en service. Suivi du RUN et contribuer aux demandes liées aux projets de la DSI Lease : Suivre les chaines de traitements pour assurer une continuité de service, Analyser et traiter les incidents techniques (maintenance), Effectuer le suivi des flux à destination du Groupe, Coordonner et assurer la communication. Profil et compétences requisesDe formation supérieure minimum BAC + 5 en informatique, vous justifiez d'au moins 2 ans d'expérience professionnelle (hors stage / alternance) sur un poste similaire et avez : Une expérience significative en développement SQL, Une expérience technique d’alimentation d’une plateforme Data, BI et DWH, Une expérience opérationnelle de fonctionnement en mode agile, De bonnes connaissances et compréhension des métiers de la Banque. La connaissance du Leasing est un plus. Compétences techniques : Confluence, Jira Outils techniques/programmations : SQL, JAVA, PL/SQL, Shell, Power Shell… Connaissance des outils DATA et BI : Hadoop, Power BI,… Bases de données relationnelles (Oracle, …) Connaissance d’UNIX et Linux Connaissance de l’outil Control’M Compétences méthodologiques : Aptitude à respecter les contraintes, jalons et en particulier les délais, Aptitude à gérer les priorités et être autonome, Forte capacité d’analyse des besoins demandés par le métier. Compétences relationnelles : Bon relationnel et bonne communication écrite et orale, Ecoute, Capacité d'analyse, Esprit de synthèse, Force de proposition, Capacité à travailler en équipe, Autonomie, Capacité d'organisation, Sens du service, Capacité d'adaptation. Informations complémentaires sur le posteNotre processus de recrutement Notre processus de recrutement se déroule en 3 phases : Un échange téléphonique avec nos équipes RH afin de comprendre votre projet professionnel Un échange en visio ou sur site avec nos équipes RH pour faire plus ample connaissance et présenter nos projets Un échange en visio ou sur site avec le/la futur/e manager et éventuellement votre future équipe Nos avantages ? 🤝BPCE SI, c'est un cadre de travail agréable avec un accompagnement de proximité, des formations, de multiples évolutions possibles au sein du groupe. 🎈 Un package de rémunération attrayant comprenant une part variable sur objectif individuel et une prime d’intéressement. 🚉 70 % de prise en charge des frais de transports en commun ! ☀️ Environ 9 semaines de congés annuels (congés et RTT) 💻 Télétravail hybride ! 30 jours de télétravail par trimestre et flexibilité des horaires 🤝Une politique familiale, des aides et une flexibilité pour les collaborateurs aidants, les parents et futurs parents. 💡 Accès à un Plan Epargne Entreprise avec abondement ! Et un très bon niveau de protection sociale. 🎳 Un CSE actif ! Des locaux attractifs et des comités d'animations par site Et bien plus encore ! Nous pourrons en discuter en entretien ! A bientôt ! L'équipe RH",
-      "source": "Groupe BPCE · Open Data",
-      "source_url": "https://recrutement.bpce.fr/job/business-analyst-technique-dsi-lease-f-h",
-      "source_key": "bpce",
-      "collection_method": "open_data",
-      "pathways": [
-        "CMSI",
-        "ID"
-      ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
-      "status": "source_present",
-      "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
-      "modified_at": "2026-11-19T14:08:07",
       "salary_min": null,
       "salary_max": null,
       "remote_source": null
@@ -2560,10 +2660,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-19T13:44:47",
       "salary_min": null,
       "salary_max": null,
@@ -2701,10 +2801,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-18T13:12:40",
       "salary_min": null,
       "salary_max": null,
@@ -2833,10 +2933,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-18T13:12:01",
       "salary_min": null,
       "salary_max": null,
@@ -2883,10 +2983,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-18T12:38:49",
       "salary_min": null,
       "salary_max": null,
@@ -2932,10 +3032,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-18T10:10:09",
       "salary_min": null,
       "salary_max": null,
@@ -2985,10 +3085,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-17T12:54:46",
       "salary_min": null,
       "salary_max": null,
@@ -3035,10 +3135,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-16T22:05:00",
       "salary_min": null,
       "salary_max": null,
@@ -3085,10 +3185,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-13T12:56:19",
       "salary_min": null,
       "salary_max": null,
@@ -3134,10 +3234,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-12T17:10:07",
       "salary_min": null,
       "salary_max": null,
@@ -3187,10 +3287,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-10T11:10:05",
       "salary_min": null,
       "salary_max": null,
@@ -3241,10 +3341,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-09T17:03:38",
       "salary_min": null,
       "salary_max": null,
@@ -3291,10 +3391,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-06T11:10:04",
       "salary_min": null,
       "salary_max": null,
@@ -3342,10 +3442,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-06T08:16:33",
       "salary_min": null,
       "salary_max": null,
@@ -3393,10 +3493,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-06T08:14:59",
       "salary_min": null,
       "salary_max": null,
@@ -3445,10 +3545,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-06T08:13:11",
       "salary_min": null,
       "salary_max": null,
@@ -3497,10 +3597,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-06T08:08:43",
       "salary_min": null,
       "salary_max": null,
@@ -3548,10 +3648,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-05T14:33:56",
       "salary_min": null,
       "salary_max": null,
@@ -3676,10 +3776,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-05T11:26:49",
       "salary_min": null,
       "salary_max": null,
@@ -3726,10 +3826,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-04T12:10:10",
       "salary_min": null,
       "salary_max": null,
@@ -3777,10 +3877,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-02T11:10:06",
       "salary_min": null,
       "salary_max": null,
@@ -3824,10 +3924,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-28T07:10:06",
       "salary_min": null,
       "salary_max": null,
@@ -3875,10 +3975,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-27T16:10:09",
       "salary_min": null,
       "salary_max": null,
@@ -4015,10 +4115,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-27T10:01:45",
       "salary_min": null,
       "salary_max": null,
@@ -4155,10 +4255,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-23T14:17:37",
       "salary_min": null,
       "salary_max": null,
@@ -4205,10 +4305,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-22T17:04:24",
       "salary_min": null,
       "salary_max": null,
@@ -4252,10 +4352,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-21T14:10:11",
       "salary_min": null,
       "salary_max": null,
@@ -4301,10 +4401,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-19T07:52:09",
       "salary_min": null,
       "salary_max": null,
@@ -4349,10 +4449,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-16T09:54:33",
       "salary_min": null,
       "salary_max": null,
@@ -4397,10 +4497,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-14T15:33:53",
       "salary_min": null,
       "salary_max": null,
@@ -4450,10 +4550,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-14T10:10:05",
       "salary_min": null,
       "salary_max": null,
@@ -4501,10 +4601,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-13T10:10:11",
       "salary_min": null,
       "salary_max": null,
@@ -4550,10 +4650,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-12T15:47:19",
       "salary_min": null,
       "salary_max": null,
@@ -4600,10 +4700,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-09T09:10:12",
       "salary_min": null,
       "salary_max": null,
@@ -4652,10 +4752,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-07T15:11:57",
       "salary_min": null,
       "salary_max": null,
@@ -4702,10 +4802,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-06T11:10:10",
       "salary_min": null,
       "salary_max": null,
@@ -4843,10 +4943,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-18T13:37:40",
       "salary_min": null,
       "salary_max": null,
@@ -4890,152 +4990,11 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-15T13:57:47",
-      "salary_min": null,
-      "salary_max": null,
-      "remote_source": null
-    },
-    {
-      "id": "BPCE_INFO01885",
-      "title": "Chef de Projet SI (F/H) - Lead et Opportunités",
-      "company": "BPCE Solutions Informatiques",
-      "family": "Chef de projet SI",
-      "contract": "CDI",
-      "source_contract": "CDI",
-      "domain": "Chef de projet SI",
-      "duration": null,
-      "duration_evidence": null,
-      "duration_note": null,
-      "education_level": "Bac+5",
-      "education_evidence": "Bac +5",
-      "education_note": "Champ degree de l’export BPCE.",
-      "study_stage": null,
-      "study_stage_evidence": null,
-      "requirements_method": "bpce_structured_and_text",
-      "locations": [
-        {
-          "city": "Saint-Estève",
-          "region": "Occitanie",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Occitanie"
-          }
-        },
-        {
-          "city": "Saint-Herblain",
-          "region": "Pays de la Loire",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Pays de la Loire"
-          }
-        },
-        {
-          "city": "Villeneuve-d'Ascq",
-          "region": "Hauts-de-France",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Hauts-de-France"
-          }
-        },
-        {
-          "city": "Bois-Guillaume",
-          "region": "Normandie",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Normandie"
-          }
-        },
-        {
-          "city": "Paris",
-          "region": "Île-de-France",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Ile de France"
-          }
-        },
-        {
-          "city": "Villeurbanne",
-          "region": "Auvergne-Rhône-Alpes",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "AUVERGNE-RHÔNE-ALPES"
-          }
-        },
-        {
-          "city": "Saint-Jacques-de-la-Lande",
-          "region": "Bretagne",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Bretagne"
-          }
-        },
-        {
-          "city": "Aix-en-provence",
-          "region": "Provence-Alpes-Côte d'Azur",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Provence-Alpes-Côte d'Azur"
-          }
-        },
-        {
-          "city": "BALMA",
-          "region": "Occitanie",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Occitanie"
-          }
-        },
-        {
-          "city": "Saint-Jean-de-la-Ruelle",
-          "region": "Centre-Val de Loire",
-          "country_code": "FR",
-          "country": "France",
-          "country_evidence": {
-            "country": "France",
-            "state": "Centre-Val de Loire"
-          }
-        }
-      ],
-      "skills": [
-        "Agile",
-        "Gestion de projet",
-        "Jira"
-      ],
-      "description": "BPCE Solutions Informatiques, une entreprise dynamique et innovante fait partie du groupe BPCE, 2ème groupe bancaire français. Nos 2600 collaborateurs, présents sur 19 villes en France, imaginent et inventent, des solutions SI pour faciliter la vie des utilisateurs des Caisses d'épargne, des Banques Populaires et de plusieurs autres filiales. Entreprise humaine et engagée, notre politique de Responsabilité sociale de l’entreprise porte des sujets clés comme la mixité, la diversité, le handicap, la qualité de vie au travail et le développement durable. Plus de 80 métiers sont présents au sein de BPCE SI et plus de 50 technologies et langages de développement sont utilisés dans nos solutions bancaires ! Passionné(e) par l'informatique et envie de nouveaux challenges ? Rejoignez nos équipes d'experts et intervenez sur nos projets innovants en utilisant les dernières tendances technologiques (IA générative, Low Code / No Code, Cloud, DevOps). Alors, pour booster votre carrière et profiter de la diversité des terrains de jeux que proposent BPCE Solutions informatiques et le Groupe BPCE, rejoignez-nous ! Poste et missions Au sein du domaine Gestion de la relation client qui regroupe l‘ensemble des outils de contacts multicanaux, vous intégrez le produit Leads et opportunités. Ce produit est au cœur de la relation client, avec un périmètre riche et transverse en lien étroit avec le métier du marketing BPA. Il couvre l’ensemble des outils de gestion de campagne marketing et de gestion des leads digitaux ou agence. Votre mission : • La gestion des projets et évolutions • Animer les cérémonies Scrum : incluant le Sprint Planning, les Daily Stand-ups, les Sprint Reviews et les Sprint Retrospectives • Suivre les développements informatiques et coordonner toutes les parties prenantes impliquées dans les projets ou évolutions • Préparer les supports, participer/animer les différentes instances (comité projet, comité de pilotage) pour assurer la synchronisation et la résolution des problèmes et les orientations futures • Contribuer au Product Backlog Refinement : recueillir, instruire et détailler les besoins métiers sous forme de user stories claires, concises et testables et leur alignement avec la stratégie future • Suivre le budget alloué à chaque projet ou évolution • Assurer le reporting de suivi et d’avancement des projets et évolutions, en utilisant les outils de gestion de projet Confluence & JIRA pour la visualisation du flux de valeur • Analyser et suivre la résolution des incidents de production en collaboration avec l’équipe de développement, en privilégiant une approche Agile pour la résolution rapide des problèmes • Coordonner les mises en production avec l’équipe Prod Appli BPCE IT, en assurant une communication fluide et en anticipant les prochaines itérations • Assurer l’assistance et le support aux utilisateurs métiers Profil et compétences requises Chef de projet confirmé dans un contexte agile, idéalement dans le domaine du marketing digital • Gestion de projets • Bonne compréhension des méthodologies Agiles – Scrum • Capacité à animer des réunions et ateliers en anglais • Appétence pour les outils d'IA • Autonomie • Aisance relationnelle et sens aigue de la diplomatie • Proactivité et force de proposition • Capacité à vulgariser les concepts • Capacité à accompagner le changement Informations complémentaires sur le poste Organisation du temps de travail : Poste en forfait jours. Notre processus de recrutement : Notre processus de recrutement se déroule en 3 phases : Un échange téléphonique avec nos équipes RH afin de comprendre votre projet professionnel Un échange en visio ou sur site avec nos équipes RH pour faire plus ample connaissance et présenter nos projets Un échange en visio ou sur site avec le/la futur/e manager et éventuellement votre future équipe Nos avantages ? 🤝BPCE SI, c'est un cadre de travail agréable avec un accompagnement de proximité, des formations, de multiples évolutions possibles au sein du groupe. 🎈 Un package de rémunération attrayant comprenant une part variable sur objectif individuel et une prime d’intéressement. 🚉 80 % de prise en charge des frais de transports en commun ! ☀️ Environ 9 semaines de congés annuels (congés et RTT) 💻 Travail hybride ! 30 jours de télétravail par trimestre et flexibilité des horaires 🤝Une politique familiale, des aides et une flexibilité pour les collaborateurs aidants, les parents et futurs parents. 💡 Accès à un Plan Epargne Entreprise avec abondement ! Et un très bon niveau de protection sociale. 🎳 Un CSE actif ! Des locaux attractifs et des comités d'animations par site Et bien plus encore ! Nous pourrons en discuter en entretien ! A bientôt ! L'équipe RH",
-      "source": "Groupe BPCE · Open Data",
-      "source_url": "https://recrutement.bpce.fr/job/chef-de-projet-si-f-h-lead-et-opportunites",
-      "source_key": "bpce",
-      "collection_method": "open_data",
-      "pathways": [
-        "CMSI"
-      ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
-      "status": "source_present",
-      "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
-      "modified_at": "2026-09-14T09:49:10",
       "salary_min": null,
       "salary_max": null,
       "remote_source": null
@@ -5080,10 +5039,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-08-14T12:10:05",
       "salary_min": null,
       "salary_max": null,
@@ -5133,10 +5092,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-07-20T08:34:35",
       "salary_min": null,
       "salary_max": null,
@@ -5188,10 +5147,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "bpce_export",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-07-07T13:17:29",
       "salary_min": null,
       "salary_max": null,
@@ -5632,6 +5591,165 @@
       "remote_source": null
     },
     {
+      "id": "sr-soprasteria1-744000166992648",
+      "title": "Stage - Data Engineer - Services Publics - Nantes",
+      "company": "Sopra Steria",
+      "family": "Data Engineer / Architecture",
+      "domain": "Data Engineer / Architecture",
+      "contract": "Stage",
+      "source_contract": "Intern ; catégorie issue de l’intitulé : Stage",
+      "duration": null,
+      "duration_evidence": null,
+      "duration_note": null,
+      "education_level": "Master 2",
+      "education_evidence": "Master 2",
+      "education_note": "Niveau explicite dans la rubrique Qualifications, sans équivalence déduite.",
+      "study_stage": "Fin d’études",
+      "study_stage_evidence": "Fin d’études",
+      "requirements_method": "public_posting_facts",
+      "locations": [
+        {
+          "city": "Nantes",
+          "region": "Pays de la Loire",
+          "country_code": "FR",
+          "country": "FR",
+          "country_evidence": {
+            "country": "fr"
+          }
+        }
+      ],
+      "skills": [
+        "Python",
+        "Spark",
+        "Git",
+        "Recette / tests"
+      ],
+      "description": "Poste : Stage - Data Engineer - Services Publics - Nantes. Entreprise : Sopra Steria. Localisation : Nantes (FR). Outils et compétences repérés : Python, Spark, Git, Recette / tests. Cette fiche reprend des faits structurés, pas le descriptif intégral. Consulte la fiche du recruteur pour les missions, les exigences et la disponibilité.",
+      "source": "Sopra Steria · SmartRecruiters",
+      "source_key": "sr-soprasteria1",
+      "source_url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166992648-stage-data-engineer-services-publics-nantes",
+      "collection_method": "public_api",
+      "pathways": [
+        "ID"
+      ],
+      "observed_at": "2026-12-14T20:49:15+00:00",
+      "status": "source_present",
+      "status_origin": "public_posting_api",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
+      "modified_at": "2026-12-14T16:20:22.637Z",
+      "published_at": "2026-12-14T16:20:22.637Z",
+      "salary_min": null,
+      "salary_max": null,
+      "remote_source": null,
+      "status_note": "Présente dans l’API publique au moment de la collecte ; disponibilité à confirmer sur la fiche recruteur."
+    },
+    {
+      "id": "sr-soprasteria1-744000166916728",
+      "title": "Stage - Business Analyst - Energie & Telecom - Nantes",
+      "company": "Sopra Steria",
+      "family": "Business Analyst",
+      "domain": "Business Analyst",
+      "contract": "Stage",
+      "source_contract": "Full-time ; catégorie issue de l’intitulé : Stage",
+      "duration": null,
+      "duration_evidence": null,
+      "duration_note": null,
+      "education_level": "Bac+5",
+      "education_evidence": "Bac+5",
+      "education_note": "Niveau repéré automatiquement dans le texte ; vérifier les précisions de l’annonce.",
+      "study_stage": null,
+      "study_stage_evidence": null,
+      "requirements_method": "public_posting_facts",
+      "locations": [
+        {
+          "city": "Saint-Herblain",
+          "region": "Pays de la Loire",
+          "country_code": "FR",
+          "country": "FR",
+          "country_evidence": {
+            "country": "fr"
+          }
+        }
+      ],
+      "skills": [
+        "SQL",
+        "Agile",
+        "Jira",
+        "Gestion de projet",
+        "Recette / tests"
+      ],
+      "description": "Poste : Stage - Business Analyst - Energie & Telecom - Nantes. Entreprise : Sopra Steria. Localisation : Saint-Herblain (FR). Outils et compétences repérés : SQL, Agile, Jira, Gestion de projet, Recette / tests. Cette fiche reprend des faits structurés, pas le descriptif intégral. Consulte la fiche du recruteur pour les missions, les exigences et la disponibilité.",
+      "source": "Sopra Steria · SmartRecruiters",
+      "source_key": "sr-soprasteria1",
+      "source_url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166916728-stage-business-analyst-energie-telecom-nantes",
+      "collection_method": "public_api",
+      "pathways": [
+        "CMSI",
+        "ID"
+      ],
+      "observed_at": "2026-12-14T20:49:15+00:00",
+      "status": "source_present",
+      "status_origin": "public_posting_api",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
+      "modified_at": "2026-12-14T10:32:58.654Z",
+      "published_at": "2026-12-14T10:32:58.654Z",
+      "salary_min": null,
+      "salary_max": null,
+      "remote_source": null,
+      "status_note": "Présente dans l’API publique au moment de la collecte ; disponibilité à confirmer sur la fiche recruteur."
+    },
+    {
+      "id": "sr-soprasteria1-744000166891988",
+      "title": "Stage - Business Analyst - Défense & Sécurité - Rennes",
+      "company": "Sopra Steria",
+      "family": "Business Analyst",
+      "domain": "Business Analyst",
+      "contract": "Stage",
+      "source_contract": "Full-time ; catégorie issue de l’intitulé : Stage",
+      "duration": null,
+      "duration_evidence": null,
+      "duration_note": null,
+      "education_level": "master 2",
+      "education_evidence": "master 2",
+      "education_note": "Niveau explicite dans la rubrique Qualifications, sans équivalence déduite.",
+      "study_stage": "Fin d’études",
+      "study_stage_evidence": "Fin d’études",
+      "requirements_method": "public_posting_facts",
+      "locations": [
+        {
+          "city": "Cesson-Sévigné",
+          "region": "Bretagne",
+          "country_code": "FR",
+          "country": "FR",
+          "country_evidence": {
+            "country": "fr"
+          }
+        }
+      ],
+      "skills": [
+        "Recette / tests"
+      ],
+      "description": "Poste : Stage - Business Analyst - Défense & Sécurité - Rennes. Entreprise : Sopra Steria. Localisation : Cesson-Sévigné (FR). Outils et compétences repérés : Recette / tests. Cette fiche reprend des faits structurés, pas le descriptif intégral. Consulte la fiche du recruteur pour les missions, les exigences et la disponibilité.",
+      "source": "Sopra Steria · SmartRecruiters",
+      "source_key": "sr-soprasteria1",
+      "source_url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166891988-stage-business-analyst-defense-securite-rennes",
+      "collection_method": "public_api",
+      "pathways": [
+        "CMSI",
+        "ID"
+      ],
+      "observed_at": "2026-12-14T20:49:15+00:00",
+      "status": "source_present",
+      "status_origin": "public_posting_api",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
+      "modified_at": "2026-12-14T08:31:51.517Z",
+      "published_at": "2026-12-14T08:31:51.517Z",
+      "salary_min": null,
+      "salary_max": null,
+      "remote_source": null,
+      "status_note": "Présente dans l’API publique au moment de la collecte ; disponibilité à confirmer sur la fiche recruteur."
+    },
+    {
       "id": "sr-soprasteria1-744000166680119",
       "title": "Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis",
       "company": "Sopra Steria",
@@ -5672,10 +5790,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-11T15:04:30.911Z",
       "published_at": "2026-12-11T15:04:30.911Z",
       "salary_min": null,
@@ -5722,10 +5840,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-11T11:54:03.796Z",
       "published_at": "2026-12-11T11:54:03.796Z",
       "salary_min": null,
@@ -5774,10 +5892,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-11T09:42:01.909Z",
       "published_at": "2026-12-11T09:42:01.909Z",
       "salary_min": null,
@@ -5824,10 +5942,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-07T10:16:06.164Z",
       "published_at": "2026-12-07T10:16:06.164Z",
       "salary_min": null,
@@ -5876,10 +5994,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-01T19:20:29.806Z",
       "published_at": "2026-12-01T19:20:29.806Z",
       "salary_min": null,
@@ -5927,10 +6045,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-30T19:26:24.911Z",
       "published_at": "2026-11-30T19:26:24.911Z",
       "salary_min": null,
@@ -5979,10 +6097,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-26T10:59:05.440Z",
       "published_at": "2026-11-26T10:59:05.440Z",
       "salary_min": null,
@@ -6030,64 +6148,12 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-26T10:25:33.094Z",
       "published_at": "2026-11-26T10:25:33.094Z",
-      "salary_min": null,
-      "salary_max": null,
-      "remote_source": null,
-      "status_note": "Présente dans l’API publique au moment de la collecte ; disponibilité à confirmer sur la fiche recruteur."
-    },
-    {
-      "id": "sr-soprasteria1-744000163842371",
-      "title": "Stage - Chef/Cheffe de projet Numérique Responsable",
-      "company": "Sopra Steria",
-      "family": "Chef de projet SI",
-      "domain": "Chef de projet SI",
-      "contract": "Stage",
-      "source_contract": "Intern ; catégorie issue de l’intitulé : Stage",
-      "duration": null,
-      "duration_evidence": null,
-      "duration_note": null,
-      "education_level": "Bac+4/5",
-      "education_evidence": "Bac+4/5",
-      "education_note": "Niveau repéré automatiquement dans le texte ; vérifier les précisions de l’annonce.",
-      "study_stage": null,
-      "study_stage_evidence": null,
-      "requirements_method": "public_posting_facts",
-      "locations": [
-        {
-          "city": "Paris",
-          "region": "IDF",
-          "country_code": "FR",
-          "country": "FR",
-          "country_evidence": {
-            "country": "fr"
-          }
-        }
-      ],
-      "skills": [
-        "Power BI",
-        "Excel",
-        "Gestion de projet"
-      ],
-      "description": "Poste : Stage - Chef/Cheffe de projet Numérique Responsable. Entreprise : Sopra Steria. Localisation : Paris (FR). Outils et compétences repérés : Power BI, Excel, Gestion de projet. Cette fiche reprend des faits structurés, pas le descriptif intégral. Consulte la fiche du recruteur pour les missions, les exigences et la disponibilité.",
-      "source": "Sopra Steria · SmartRecruiters",
-      "source_key": "sr-soprasteria1",
-      "source_url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163842371-stage-chef-cheffe-de-projet-numerique-responsable",
-      "collection_method": "public_api",
-      "pathways": [
-        "CMSI"
-      ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
-      "status": "source_present",
-      "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
-      "modified_at": "2026-11-26T10:07:30.709Z",
-      "published_at": "2026-11-26T10:07:30.709Z",
       "salary_min": null,
       "salary_max": null,
       "remote_source": null,
@@ -6134,10 +6200,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-23T08:41:13.272Z",
       "published_at": "2026-11-23T08:41:13.272Z",
       "salary_min": null,
@@ -6187,10 +6253,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-19T15:13:14.659Z",
       "published_at": "2026-11-19T15:13:14.659Z",
       "salary_min": null,
@@ -6238,10 +6304,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-19T13:46:32.185Z",
       "published_at": "2026-11-19T13:46:32.185Z",
       "salary_min": null,
@@ -6289,10 +6355,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-19T10:55:35.671Z",
       "published_at": "2026-11-19T10:55:35.671Z",
       "salary_min": null,
@@ -6340,10 +6406,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-19T10:33:01.707Z",
       "published_at": "2026-11-19T10:33:01.707Z",
       "salary_min": null,
@@ -6393,10 +6459,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-12T14:39:33.840Z",
       "published_at": "2026-11-12T14:39:33.840Z",
       "salary_min": null,
@@ -6449,10 +6515,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-10T12:45:57.918Z",
       "published_at": "2026-11-10T12:45:57.918Z",
       "salary_min": null,
@@ -6498,67 +6564,12 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-09T11:15:03.358Z",
       "published_at": "2026-11-09T11:15:03.358Z",
-      "salary_min": null,
-      "salary_max": null,
-      "remote_source": null,
-      "status_note": "Présente dans l’API publique au moment de la collecte ; disponibilité à confirmer sur la fiche recruteur."
-    },
-    {
-      "id": "sr-soprasteria1-744000160227470",
-      "title": "Stage - Business Analyst - Energie & Telecom - Nantes",
-      "company": "Sopra Steria",
-      "family": "Business Analyst",
-      "domain": "Business Analyst",
-      "contract": "Stage",
-      "source_contract": "Full-time ; catégorie issue de l’intitulé : Stage",
-      "duration": null,
-      "duration_evidence": null,
-      "duration_note": null,
-      "education_level": "Bac+5",
-      "education_evidence": "Bac+5",
-      "education_note": "Niveau repéré automatiquement dans le texte ; vérifier les précisions de l’annonce.",
-      "study_stage": null,
-      "study_stage_evidence": null,
-      "requirements_method": "public_posting_facts",
-      "locations": [
-        {
-          "city": "Saint-Herblain",
-          "region": "Pays de la Loire",
-          "country_code": "FR",
-          "country": "FR",
-          "country_evidence": {
-            "country": "fr"
-          }
-        }
-      ],
-      "skills": [
-        "SQL",
-        "Agile",
-        "Jira",
-        "Gestion de projet",
-        "Recette / tests"
-      ],
-      "description": "Poste : Stage - Business Analyst - Energie & Telecom - Nantes. Entreprise : Sopra Steria. Localisation : Saint-Herblain (FR). Outils et compétences repérés : SQL, Agile, Jira, Gestion de projet, Recette / tests. Cette fiche reprend des faits structurés, pas le descriptif intégral. Consulte la fiche du recruteur pour les missions, les exigences et la disponibilité.",
-      "source": "Sopra Steria · SmartRecruiters",
-      "source_key": "sr-soprasteria1",
-      "source_url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160227470-stage-business-analyst-energie-telecom-nantes",
-      "collection_method": "public_api",
-      "pathways": [
-        "CMSI",
-        "ID"
-      ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
-      "status": "source_present",
-      "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
-      "modified_at": "2026-11-06T15:10:27.669Z",
-      "published_at": "2026-11-06T15:10:27.669Z",
       "salary_min": null,
       "salary_max": null,
       "remote_source": null,
@@ -6604,10 +6615,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-05T15:19:11.655Z",
       "published_at": "2026-11-05T15:19:11.655Z",
       "salary_min": null,
@@ -6657,10 +6668,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-04T09:04:41.953Z",
       "published_at": "2026-11-04T09:04:41.953Z",
       "salary_min": null,
@@ -6708,10 +6719,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-29T13:48:28.794Z",
       "published_at": "2026-10-29T13:48:28.794Z",
       "salary_min": null,
@@ -6760,10 +6771,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-29T13:45:14.293Z",
       "published_at": "2026-10-29T13:45:14.293Z",
       "salary_min": null,
@@ -6813,10 +6824,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-29T13:44:43.338Z",
       "published_at": "2026-10-29T13:44:43.338Z",
       "salary_min": null,
@@ -6865,10 +6876,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-29T09:21:01.281Z",
       "published_at": "2026-10-29T09:21:01.281Z",
       "salary_min": null,
@@ -6916,10 +6927,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-27T14:18:48.740Z",
       "published_at": "2026-10-27T14:18:48.740Z",
       "salary_min": null,
@@ -6969,10 +6980,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-26T10:17:15.249Z",
       "published_at": "2026-10-26T10:17:15.249Z",
       "salary_min": null,
@@ -7018,10 +7029,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-21T09:09:25.498Z",
       "published_at": "2026-10-21T09:09:25.498Z",
       "salary_min": null,
@@ -7067,10 +7078,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-28T16:55:53.183Z",
       "published_at": "2026-09-28T16:55:53.183Z",
       "salary_min": null,
@@ -7121,10 +7132,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-28T08:33:10.165Z",
       "published_at": "2026-09-28T08:33:10.165Z",
       "salary_min": null,
@@ -7174,10 +7185,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-25T09:18:01.147Z",
       "published_at": "2026-09-25T09:18:01.147Z",
       "salary_min": null,
@@ -7226,10 +7237,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-16T11:06:37.696Z",
       "published_at": "2026-09-16T11:06:37.696Z",
       "salary_min": null,
@@ -7278,10 +7289,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-16T10:58:26.604Z",
       "published_at": "2026-09-16T10:58:26.604Z",
       "salary_min": null,
@@ -7330,10 +7341,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-16T10:57:41.462Z",
       "published_at": "2026-09-16T10:57:41.462Z",
       "salary_min": null,
@@ -7379,10 +7390,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-16T10:29:41.961Z",
       "published_at": "2026-09-16T10:29:41.961Z",
       "salary_min": null,
@@ -7430,10 +7441,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-16T10:06:14.323Z",
       "published_at": "2026-09-16T10:06:14.323Z",
       "salary_min": null,
@@ -7481,10 +7492,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-16T09:45:25.709Z",
       "published_at": "2026-09-16T09:45:25.709Z",
       "salary_min": null,
@@ -7532,10 +7543,10 @@
         "CMSI",
         "ARAMIS"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-16T09:36:46.152Z",
       "published_at": "2026-09-16T09:36:46.152Z",
       "salary_min": null,
@@ -7584,10 +7595,10 @@
         "CMSI",
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-15T14:14:31.972Z",
       "published_at": "2026-09-15T14:14:31.972Z",
       "salary_min": null,
@@ -7634,12 +7645,60 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-09-14T12:20:58.015Z",
       "published_at": "2026-09-14T12:20:58.015Z",
+      "salary_min": null,
+      "salary_max": null,
+      "remote_source": null,
+      "status_note": "Présente dans l’API publique au moment de la collecte ; disponibilité à confirmer sur la fiche recruteur."
+    },
+    {
+      "id": "sr-boschgroup-744000166901032",
+      "title": "Praktikum im Bereich Enterprise Data & AI im Sondermaschinenbau",
+      "company": "Bosch",
+      "family": "Autres métiers data",
+      "domain": "Autres métiers data",
+      "contract": "Stage",
+      "source_contract": "Full-time ; catégorie issue de l’intitulé : Stage",
+      "duration": null,
+      "duration_evidence": null,
+      "duration_note": null,
+      "education_level": null,
+      "education_evidence": null,
+      "education_note": null,
+      "study_stage": null,
+      "study_stage_evidence": null,
+      "requirements_method": "public_posting_facts",
+      "locations": [
+        {
+          "city": "Stuttgart",
+          "region": "BW",
+          "country_code": "DE",
+          "country": "DE",
+          "country_evidence": {
+            "country": "de"
+          }
+        }
+      ],
+      "skills": [],
+      "description": "Poste : Praktikum im Bereich Enterprise Data & AI im Sondermaschinenbau. Entreprise : Bosch. Localisation : Stuttgart (DE). Cette fiche reprend des faits structurés, pas le descriptif intégral. Consulte la fiche du recruteur pour les missions, les exigences et la disponibilité.",
+      "source": "Bosch · SmartRecruiters",
+      "source_key": "sr-boschgroup",
+      "source_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166901032-praktikum-im-bereich-enterprise-data-ai-im-sondermaschinenbau",
+      "collection_method": "public_api",
+      "pathways": [
+        "ID"
+      ],
+      "observed_at": "2026-12-14T20:49:15+00:00",
+      "status": "source_present",
+      "status_origin": "public_posting_api",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
+      "modified_at": "2026-12-14T09:34:46.204Z",
+      "published_at": "2026-12-14T09:34:46.204Z",
       "salary_min": null,
       "salary_max": null,
       "remote_source": null,
@@ -7682,10 +7741,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-08T12:59:25.609Z",
       "published_at": "2026-12-08T12:59:25.609Z",
       "salary_min": null,
@@ -7733,10 +7792,10 @@
       "pathways": [
         "CMSI"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-07T09:25:04.451Z",
       "published_at": "2026-12-07T09:25:04.451Z",
       "salary_min": null,
@@ -7785,10 +7844,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-04T04:07:58.277Z",
       "published_at": "2026-12-04T04:07:58.277Z",
       "salary_min": null,
@@ -7837,10 +7896,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-03T11:53:32.843Z",
       "published_at": "2026-12-03T11:53:32.843Z",
       "salary_min": null,
@@ -7887,10 +7946,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-03T09:09:49.653Z",
       "published_at": "2026-12-03T09:09:49.653Z",
       "salary_min": null,
@@ -7937,10 +7996,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-02T07:47:56.587Z",
       "published_at": "2026-12-02T07:47:56.587Z",
       "salary_min": null,
@@ -7987,10 +8046,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-02T07:37:16.158Z",
       "published_at": "2026-12-02T07:37:16.158Z",
       "salary_min": null,
@@ -8041,10 +8100,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-12-01T12:13:54.778Z",
       "published_at": "2026-12-01T12:13:54.778Z",
       "salary_min": null,
@@ -8093,10 +8152,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-30T12:41:29.017Z",
       "published_at": "2026-11-30T12:41:29.017Z",
       "salary_min": null,
@@ -8146,10 +8205,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-26T03:03:19.830Z",
       "published_at": "2026-11-26T03:03:19.830Z",
       "salary_min": null,
@@ -8196,10 +8255,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-17T10:03:33.636Z",
       "published_at": "2026-11-17T10:03:33.636Z",
       "salary_min": null,
@@ -8250,10 +8309,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-09T12:13:30.818Z",
       "published_at": "2026-11-09T12:13:30.818Z",
       "salary_min": null,
@@ -8301,10 +8360,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-11-06T13:56:59.298Z",
       "published_at": "2026-11-06T13:56:59.298Z",
       "salary_min": null,
@@ -8352,10 +8411,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-10-09T18:27:01.312Z",
       "published_at": "2026-10-09T18:27:01.312Z",
       "salary_min": null,
@@ -8403,10 +8462,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-07-03T08:44:57.141Z",
       "published_at": "2026-07-03T08:44:57.141Z",
       "salary_min": null,
@@ -8456,10 +8515,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2026-04-09T07:33:15.772Z",
       "published_at": "2026-04-09T07:33:15.772Z",
       "salary_min": null,
@@ -8509,10 +8568,10 @@
       "pathways": [
         "ID"
       ],
-      "observed_at": "2026-12-13T19:02:33+00:00",
+      "observed_at": "2026-12-14T20:49:15+00:00",
       "status": "source_present",
       "status_origin": "public_posting_api",
-      "status_checked_at": "2026-12-13T19:02:33+00:00",
+      "status_checked_at": "2026-12-14T20:49:15+00:00",
       "modified_at": "2022-11-07T03:46:49.030Z",
       "published_at": "2022-11-07T03:46:49.030Z",
       "salary_min": null,
